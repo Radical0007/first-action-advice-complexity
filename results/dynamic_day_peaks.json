@@ -1,0 +1,6722 @@
+[
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.1971173061550763,
+    "peak_sub_mean": 0.006424007914159286
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.1971173061550763,
+    "peak_sub_mean": 0.006424007914159286
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.689603385566785e-14,
+    "peak_sub_mean": 4.516439819111214e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5744031547326862e-14,
+    "peak_sub_mean": 4.2085007405354496e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.689603385566785e-14,
+    "peak_sub_mean": 4.516439819111214e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.459202923898587e-14,
+    "peak_sub_mean": 3.9005616619596847e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.459202923898587e-14,
+    "peak_sub_mean": 3.9005616619596847e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.2288024622303892e-14,
+    "peak_sub_mean": 3.284683504808156e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1971173061550763,
+    "peak_sub_mean": 0.006424007914159286
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1971173061550763,
+    "peak_sub_mean": 0.006424007914159286
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.2288024622303892e-14,
+    "peak_sub_mean": 3.284683504808156e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.5360030777879865e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5360030777879865e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.5360030777879865e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.15616117706069219,
+    "peak_sub_mean": 0.034205066443553825
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.15616117706069219,
+    "peak_sub_mean": 0.034205066443553825
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.8914660847374923e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.8914660847374923e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.8914660847374923e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.0827442557042824e-15,
+    "peak_sub_mean": 2.0529271905050974e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.0827442557042824e-15,
+    "peak_sub_mean": 2.0529271905050974e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.0827442557042824e-15,
+    "peak_sub_mean": 2.0529271905050974e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15616117706069219,
+    "peak_sub_mean": 0.034205066443553825
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.15616117706069219,
+    "peak_sub_mean": 0.009978632478632477
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.15616117706069219,
+    "peak_sub_mean": 0.009978632478632477
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1463974195988306,
+    "peak_sub_mean": 0.009354732549365445
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1463974195988306,
+    "peak_sub_mean": 0.009354732549365445
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.1463974195988306,
+    "peak_sub_mean": 0.009354732549365445
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 7.85727335430029e-15,
+    "peak_sub_mean": 1.8476344714545876e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.506526201008284e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.723069412026724e-15,
+    "peak_sub_mean": 4.721732538161724e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.312548785521588e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.938893903907228e-15,
+    "peak_sub_mean": 1.3344026738283133e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.558093365361802e-15,
+    "peak_sub_mean": 4.3111471000607044e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0675221390626506e-14,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.04929212135502e-15,
+    "peak_sub_mean": 3.4899762238586655e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.195235237598655e-14,
+    "peak_sub_mean": 6.158781571515292e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.2951725989846986e-14,
+    "peak_sub_mean": 4.413793459585959e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.686300877852366e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 4.312682955814199e-14,
+    "peak_sub_mean": 7.39053788581835e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.136165469512355e-16,
+    "peak_sub_mean": 8.21170876202039e-17
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.846725704167068e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.7897814697721016e-14,
+    "peak_sub_mean": 4.824378897686979e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1550027885459035,
+    "peak_sub_mean": 0.00505750191921034
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.09877129312572633,
+    "peak_sub_mean": 0.0027189029129360363
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1271748827557864,
+    "peak_sub_mean": 0.0034359590729781493
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.206713148795209e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.006956206854043287
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.206713148795209e-15,
+    "peak_sub_mean": 1.642341752404078e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.011388743281950121
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.15500278854590377,
+    "peak_sub_mean": 0.007188155915250731
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.07393818203253e-15,
+    "peak_sub_mean": 1.7449881119293328e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Nominal",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.625116657824271e-15,
+    "peak_sub_mean": 4.105854381010195e-16
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.06336218876553723,
+    "peak_sub_mean": 0.02881287222679377
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.08751748601118993,
+    "peak_sub_mean": 0.0262346349545335
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.06336218876553759,
+    "peak_sub_mean": 0.02881287222679377
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.05581869489356912,
+    "peak_sub_mean": 0.017618737904765053
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.08751748601118686,
+    "peak_sub_mean": 0.031152281949012362
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.08751748601118686,
+    "peak_sub_mean": 0.031152281949012362
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.2458516053424295,
+    "peak_sub_mean": 0.028271390758646715
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.072439321486445,
+    "peak_sub_mean": 0.03294054316696477
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.8322494304958795e-14,
+    "peak_sub_mean": 3.777386030529379e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.08447749809305814,
+    "peak_sub_mean": 0.0253168128604177
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.08447749809305814,
+    "peak_sub_mean": 0.0253168128604177
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.0566838166125556e-14,
+    "peak_sub_mean": 2.833039522897034e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.2032543620216154e-14,
+    "peak_sub_mean": 2.9151566105172384e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.2032543620216154e-14,
+    "peak_sub_mean": 2.9151566105172384e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1069014998136786,
+    "peak_sub_mean": 0.005989225053663788
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.03253641696957601,
+    "peak_sub_mean": 0.0018228736173980405
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.2484334329610462e-13,
+    "peak_sub_mean": 2.935685882422289e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1069014998136786,
+    "peak_sub_mean": 0.005989225053663788
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1069014998136786,
+    "peak_sub_mean": 0.005989225053663788
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.2135122180530449e-13,
+    "peak_sub_mean": 2.8535687948020852e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1356620478348886,
+    "peak_sub_mean": 0.017406735500791
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11517903207013377,
+    "peak_sub_mean": 0.0064529791044421105
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.0077864360198160055,
+    "peak_sub_mean": 0.00043624006931533256
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1813618474431228e-14,
+    "peak_sub_mean": 3.982678749579889e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.22312047338283741,
+    "peak_sub_mean": 0.1446909189822281
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.12935423590053705
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.22312047338283741,
+    "peak_sub_mean": 0.12677904113051439
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.22312047338283741,
+    "peak_sub_mean": 0.12677904113051439
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.21032747492569334,
+    "peak_sub_mean": 0.10432359771473276
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.22312047338283741,
+    "peak_sub_mean": 0.12677904113051439
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.22312047338283741,
+    "peak_sub_mean": 0.12677904113051439
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.19865275667456303,
+    "peak_sub_mean": 0.10638001992121009
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.12281115564577992,
+    "peak_sub_mean": 0.10665676517237355
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.734256926952141,
+    "peak_sub_mean": 0.02803205128205131
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.734256926952141,
+    "peak_sub_mean": 0.02803205128205131
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.734256926952141,
+    "peak_sub_mean": 0.02803205128205131
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.8306765050369254,
+    "peak_sub_mean": 0.03257051282051285
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.8100670724463219,
+    "peak_sub_mean": 0.02061516844623012
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03419077621171974
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.025448717948717954
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.6027351276661809,
+    "peak_sub_mean": 0.015338836261761142
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03419077621171974
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.9630371805077651,
+    "peak_sub_mean": 0.028129309293873504
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.9630371805077651,
+    "peak_sub_mean": 0.028129309293873504
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03257051282051285
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03257051282051285
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03257051282051285
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.700029006457271e-13,
+    "peak_sub_mean": 3.2692865508793675e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.083680916646895e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.5969857642630593e-14,
+    "peak_sub_mean": 3.9416202057697865e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0632496655092211
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.037773203913396225
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.037773203913396225
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.04255162773914873
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.49608333333333315,
+    "peak_sub_mean": 0.0645031030579935
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.08203400373211647,
+    "peak_sub_mean": 0.044582798647128496
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.08203400373211647,
+    "peak_sub_mean": 0.01458159854056872
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.08203400373211688,
+    "peak_sub_mean": 0.043987628093492014
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09192632088357357,
+    "peak_sub_mean": 0.06628810927389744
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.05009766926526865,
+    "peak_sub_mean": 0.002581421569085371
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.05009766926526865,
+    "peak_sub_mean": 0.002581421569085371
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11328707564865682,
+    "peak_sub_mean": 0.08169135866352667
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11318749913576175,
+    "peak_sub_mean": 0.08161955399752396
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.022954453523723e-13,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.09502023393090336,
+    "peak_sub_mean": 0.03500715246959259
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.09502023393090336,
+    "peak_sub_mean": 0.03500715246959259
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11912264222660406,
+    "peak_sub_mean": 0.03187294286242599
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.12690729264410178,
+    "peak_sub_mean": 0.03172682316102546
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.0311507488160934,
+    "peak_sub_mean": 0.007403046394909085
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09502023393090336,
+    "peak_sub_mean": 0.03500715246959259
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.06590061023606629,
+    "peak_sub_mean": 0.017632637636239793
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.06656528698443441,
+    "peak_sub_mean": 0.01664132174610861
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09502023393090336,
+    "peak_sub_mean": 0.03500715246959259
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11912264222660406,
+    "peak_sub_mean": 0.03187294286242599
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.05574793411960001,
+    "peak_sub_mean": 0.013936983529900008
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11912264222660406,
+    "peak_sub_mean": 0.03449811200397587
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11912264222660406,
+    "peak_sub_mean": 0.03187294286242599
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11912264222660406,
+    "peak_sub_mean": 0.03187294286242599
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.375443454561961e-14,
+    "peak_sub_mean": 3.7363274867192775e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.06573898557691181,
+    "peak_sub_mean": 0.031322941012386654
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.06573898557691181,
+    "peak_sub_mean": 0.031322941012386654
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.0794162591993976,
+    "peak_sub_mean": 0.037839811194174525
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.01379615526196407,
+    "peak_sub_mean": 0.006573514234755062
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.0021891515307123385,
+    "peak_sub_mean": 0.0010430745722967726
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.23570884871550807,
+    "peak_sub_mean": 0.018362953590863314
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.06093166764253619,
+    "peak_sub_mean": 0.0034208965113411084
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.002245239864606914,
+    "peak_sub_mean": 0.0010697992252352946
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.23570884871550807,
+    "peak_sub_mean": 0.018362953590863314
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.20642371990658095,
+    "peak_sub_mean": 0.018362953590863314
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.22982357073805354,
+    "peak_sub_mean": 0.012903022053722986
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.06573898557691181,
+    "peak_sub_mean": 0.031322941012386654
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.06573898557691181,
+    "peak_sub_mean": 0.031322941012386654
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.06573898557691181,
+    "peak_sub_mean": 0.031322941012386654
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.743181511745743e-14,
+    "peak_sub_mean": 3.890297026007159e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.596275114522758e-14,
+    "peak_sub_mean": 2.5866882600364226e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.11706772207983204,
+    "peak_sub_mean": 0.059708030872382106
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.11706772207983204,
+    "peak_sub_mean": 0.059708030872382106
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.06534188925855534
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.02308223575657563
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.020874908280410647
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.045559095259121024
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.04557225070990843
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.0293287232344493
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.045559095259121024
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.045559095259121024
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.03242794961538721
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.11437318470837578,
+    "peak_sub_mean": 0.079271381694572
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.07707086915980553
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.13703331793227605,
+    "peak_sub_mean": 0.08706739797810249
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 2.689098803624894e-14,
+    "peak_sub_mean": 3.5515640395738184e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.001786985145379447,
+    "peak_sub_mean": 0.00047771305884278335
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.001786985145379447,
+    "peak_sub_mean": 0.00047771305884278335
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0751162139069137e-14,
+    "peak_sub_mean": 2.8740980667071363e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1058338200185398e-14,
+    "peak_sub_mean": 2.95621515432734e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1058338200185398e-14,
+    "peak_sub_mean": 2.95621515432734e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.001786985145379447,
+    "peak_sub_mean": 0.00047771305884278335
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.136551426130166e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1058338200185398e-14,
+    "peak_sub_mean": 2.95621515432734e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.001786985145379447,
+    "peak_sub_mean": 0.00047771305884278335
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1058338200185398e-14,
+    "peak_sub_mean": 2.95621515432734e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1058338200185398e-14,
+    "peak_sub_mean": 2.95621515432734e-15
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.00014605092648457835,
+    "peak_sub_mean": 3.904365686428546e-05
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.00014605092648457835,
+    "peak_sub_mean": 3.904365686428546e-05
+  },
+  {
+    "regime": "Stress-2.5x",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.136551426130166e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.16219332226526129,
+    "peak_sub_mean": 0.062243008994654014
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.16219332226526129,
+    "peak_sub_mean": 0.062243008994654014
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.18380555750517183,
+    "peak_sub_mean": 0.0571339807909128
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.28624408165774745,
+    "peak_sub_mean": 0.04426481959465774
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.6621933222652636,
+    "peak_sub_mean": 0.038724300269265245
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1621933222652636,
+    "peak_sub_mean": 0.056556269118153486
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.33388874838464316,
+    "peak_sub_mean": 0.04751136952199108
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.6621933222652635,
+    "peak_sub_mean": 0.03934006206954848
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.28624408165774745,
+    "peak_sub_mean": 0.05987224134037571
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.28624408165774745,
+    "peak_sub_mean": 0.045566764411721555
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.6621933222652636,
+    "peak_sub_mean": 0.05124024559399832
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.16219332226526129,
+    "peak_sub_mean": 0.062243008994654014
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.16219332226526129,
+    "peak_sub_mean": 0.062243008994654014
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.2944767728341598,
+    "peak_sub_mean": 0.06141976226493315
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.0824614984423383e-14,
+    "peak_sub_mean": 3.038332241947544e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.14146387079739492,
+    "peak_sub_mean": 0.030251890272083786
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.14146387079739492,
+    "peak_sub_mean": 0.030251890272083786
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.26580240883694267,
+    "peak_sub_mean": 0.02920414324197475
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.14146387079739492,
+    "peak_sub_mean": 0.026996887251246257
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.04975913931539447,
+    "peak_sub_mean": 0.0027877876770291514
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15815887877715384,
+    "peak_sub_mean": 0.019601368001309457
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.15815887877715384,
+    "peak_sub_mean": 0.019601368001309457
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.14146387079739453,
+    "peak_sub_mean": 0.008904843470261417
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.15815887877715384,
+    "peak_sub_mean": 0.019601368001309457
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.15815887877715384,
+    "peak_sub_mean": 0.019601368001309457
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.14146387079739453,
+    "peak_sub_mean": 0.008904843470261417
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.14146387079739492,
+    "peak_sub_mean": 0.030251890272083786
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.20649157970804927,
+    "peak_sub_mean": 0.02468344567406873
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-06",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.20649157970804927,
+    "peak_sub_mean": 0.02468344567406873
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-09",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.986770256735677e-15,
+    "peak_sub_mean": 3.3668005924283597e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.2506927888366537,
+    "peak_sub_mean": 0.08638505350825713
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.2506927888366537,
+    "peak_sub_mean": 0.08638505350825713
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.2506927888366537,
+    "peak_sub_mean": 0.08638505350825713
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.08683143660919011
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.08683143660919011
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.1057761668545797
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.1057761668545797
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.5180782876467726,
+    "peak_sub_mean": 0.07818632697314952
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.1057761668545797
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.1057761668545797
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.5180782876467726,
+    "peak_sub_mean": 0.07818632697314952
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.13604957410539967
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.13604957410539967
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-11",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.5739759036144578,
+    "peak_sub_mean": 0.13174688617201857
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.3736527302330196,
+    "peak_sub_mean": 0.024882683442330248
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.3736527302330196,
+    "peak_sub_mean": 0.024882683442330248
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.3736527302330196,
+    "peak_sub_mean": 0.024882683442330248
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.6657624491377638,
+    "peak_sub_mean": 0.019668584558665683
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.9095527157419274,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.605227535489551,
+    "peak_sub_mean": 0.015402264845471268
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.6657624491377643,
+    "peak_sub_mean": 0.019395545321023947
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.9824803799821141,
+    "peak_sub_mean": 0.03683549140935976
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.9560496477225926,
+    "peak_sub_mean": 0.03303802253924455
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-13",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0,
+    "peak_sub_mean": 0.03857738123375255
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 2.2578181232575083e-05,
+    "peak_sub_mean": 3.285173613316667e-06
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.4491613037775482e-13,
+    "peak_sub_mean": 2.7868486611106698e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0608597349302382e-14,
+    "peak_sub_mean": 2.833039522897034e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.1873965106421486e-14,
+    "peak_sub_mean": 2.658540711704101e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.0608597349302382e-14,
+    "peak_sub_mean": 2.833039522897034e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.876531317215644e-14,
+    "peak_sub_mean": 2.7303931633717797e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-16",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.004604976133445206,
+    "peak_sub_mean": 0.0012297647802520981
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-18",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.075079797745159e-14,
+    "peak_sub_mean": 3.16150787337785e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1145629813085935e-14,
+    "peak_sub_mean": 2.7509224352768303e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.0003429207982013852,
+    "peak_sub_mean": 2.1388585682688965e-05
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.0812924445531132e-14,
+    "peak_sub_mean": 2.6688053476566265e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.02474091880341809,
+    "peak_sub_mean": 0.000951573800131465
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-19",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 7.045646117813494e-14,
+    "peak_sub_mean": 2.7098638914667286e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.0488894994171698,
+    "peak_sub_mean": 0.002820548043298258
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-20",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.09719444444444408,
+    "peak_sub_mean": 0.005824517659179346
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.06535536026767846
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.06535536026767846
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.06535536026767846
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.044603794633791785,
+    "peak_sub_mean": 0.013386545567956865
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.08091935867237976,
+    "peak_sub_mean": 0.007928973659417388
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.08312318002921468,
+    "peak_sub_mean": 0.027546645623867327
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.022063291569089562
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.15162113899755694,
+    "peak_sub_mean": 0.022063291569089562
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.07060651938876529
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.0734288085502442
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.07135911678883142
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.06535536026767846
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.07205930696620458
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-23",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.1764461953141192,
+    "peak_sub_mean": 0.07058068692788858
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.025784904400939838
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.025784904400939838
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.019812315570738807
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.29200000000000087,
+    "peak_sub_mean": 0.007666693075932716
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.414466834258012e-13,
+    "peak_sub_mean": 2.720128527419254e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.025784904400939838
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.021976507476088418
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.29200000000000087,
+    "peak_sub_mean": 0.007969372865972496
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.025784904400939838
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.025784904400939838
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.01376682543402056
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.024820878138877053
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.024820878138877053
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-26",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.31532902244199296,
+    "peak_sub_mean": 0.030869349347693795
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.15973853427501947,
+    "peak_sub_mean": 0.04404188740297508
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.15973853427501947,
+    "peak_sub_mean": 0.04404188740297508
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.14908911820823254,
+    "peak_sub_mean": 0.03202867509541816
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.0048975303731802495,
+    "peak_sub_mean": 0.00105213184555468
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.09312083482453554,
+    "peak_sub_mean": 0.02328020870613389
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.19769589704793952,
+    "peak_sub_mean": 0.0494239742619849
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.07680237363200688,
+    "peak_sub_mean": 0.017636203817347647
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.0874954906934242,
+    "peak_sub_mean": 0.01914658967828792
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.07680237363200688,
+    "peak_sub_mean": 0.017636203817347647
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.07680237363200688,
+    "peak_sub_mean": 0.017636203817347647
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.04438555833732,
+    "peak_sub_mean": 0.011096389584330003
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.14908911820823254,
+    "peak_sub_mean": 0.04208199202131284
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.13263195178824885,
+    "peak_sub_mean": 0.03315798794706223
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-27",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.13263195178824885,
+    "peak_sub_mean": 0.03315798794706223
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-09-30",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 1.1033777162969577e-14,
+    "peak_sub_mean": 2.9972736981374422e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-01",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 3.784574205658835e-14,
+    "peak_sub_mean": 2.1247796421727756e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-02",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 5.3909868022663853e-14,
+    "peak_sub_mean": 3.1101846936152225e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-03",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 8.073056842376289e-14,
+    "peak_sub_mean": 2.176102821935403e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 0.14340191598449595,
+    "peak_sub_mean": 0.06601237557717927
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 0.14340191598449595,
+    "peak_sub_mean": 0.06601237557717927
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1420789800895289,
+    "peak_sub_mean": 0.06540338691364889
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.024023812820756288
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.12521122763639803,
+    "peak_sub_mean": 0.05206436752884469
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.137493880166165,
+    "peak_sub_mean": 0.06329272237948243
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.137493880166165,
+    "peak_sub_mean": 0.06329272237948243
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.1522097495878797,
+    "peak_sub_mean": 0.031430400191811834
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.137493880166165,
+    "peak_sub_mean": 0.06329272237948243
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.137493880166165,
+    "peak_sub_mean": 0.06329272237948243
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.11437318470837592,
+    "peak_sub_mean": 0.03940688184057074
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 0.1466711499237976,
+    "peak_sub_mean": 0.06751730594836187
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 0.1466711499237976,
+    "peak_sub_mean": 0.06751730594836187
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-04",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 0.1443829149354233,
+    "peak_sub_mean": 0.06789203124135225
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-07",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 6.511160075691973e-14,
+    "peak_sub_mean": 2.458380310629854e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "LLF-Energy",
+    "bits": 0,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "LLF-Time",
+    "bits": 0,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A4C-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Priority-Portfolio-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "Convex-Interpolation-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 1,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 2,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  },
+  {
+    "regime": "Stress-Derate50",
+    "date": "2019-10-08",
+    "method": "A-Random-Menu",
+    "bits": 3,
+    "peak_online_mean": 9.215281833487832e-15,
+    "peak_sub_mean": 2.4635126286061167e-15
+  }
+]

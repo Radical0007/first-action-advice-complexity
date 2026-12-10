@@ -1,0 +1,318 @@
+{
+  "status": "COMPLETED",
+  "failures": 0,
+  "scale": 2,
+  "c_scaled": [
+    2,
+    2
+  ],
+  "d_scaled": [
+    3,
+    6
+  ],
+  "ends": [
+    2,
+    5
+  ],
+  "p0_scaled": 2,
+  "instances": [
+    {
+      "example": "A",
+      "p_scaled": [
+        2,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "first_scaled": [
+        2,
+        0
+      ],
+      "plans_scaled": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ]
+      ],
+      "cuts": [
+        {
+          "car": 0,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "i0",
+              "t0",
+              "t1",
+              "t2"
+            ],
+            "lower_in": 4,
+            "upper_out": 3,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 0,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "t0"
+            ],
+            "lower_in": 3,
+            "upper_out": 2,
+            "deficit": 1,
+            "required": 10,
+            "max_flow": 9
+          }
+        },
+        {
+          "car": 1,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "t0"
+            ],
+            "lower_in": 3,
+            "upper_out": 2,
+            "deficit": 1,
+            "required": 10,
+            "max_flow": 9
+          }
+        },
+        {
+          "car": 1,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "i0",
+              "t0",
+              "t1",
+              "t2"
+            ],
+            "lower_in": 4,
+            "upper_out": 3,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        }
+      ]
+    },
+    {
+      "example": "B",
+      "p_scaled": [
+        2,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      "first_scaled": [
+        0,
+        2
+      ],
+      "plans_scaled": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "cuts": [
+        {
+          "car": 0,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "t0"
+            ],
+            "lower_in": 3,
+            "upper_out": 2,
+            "deficit": 1,
+            "required": 10,
+            "max_flow": 9
+          }
+        },
+        {
+          "car": 0,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "i1",
+              "t0",
+              "t3",
+              "t4",
+              "t5"
+            ],
+            "lower_in": 7,
+            "upper_out": 6,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 1,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "i1",
+              "t0",
+              "t3",
+              "t4",
+              "t5"
+            ],
+            "lower_in": 7,
+            "upper_out": 6,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 1,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "t0"
+            ],
+            "lower_in": 3,
+            "upper_out": 2,
+            "deficit": 1,
+            "required": 10,
+            "max_flow": 9
+          }
+        }
+      ]
+    },
+    {
+      "example": "C",
+      "p_scaled": [
+        2,
+        4,
+        0,
+        2,
+        1,
+        0
+      ],
+      "first_scaled": [
+        1,
+        1
+      ],
+      "plans_scaled": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      ],
+      "cuts": [
+        {
+          "car": 0,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "i0",
+              "t0",
+              "t2"
+            ],
+            "lower_in": 5,
+            "upper_out": 4,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 0,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "i1",
+              "t0",
+              "t2",
+              "t4",
+              "t5"
+            ],
+            "lower_in": 8,
+            "upper_out": 7,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 1,
+          "sign": -1,
+          "cut": {
+            "side": [
+              "i1",
+              "t0",
+              "t2",
+              "t4",
+              "t5"
+            ],
+            "lower_in": 8,
+            "upper_out": 7,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        },
+        {
+          "car": 1,
+          "sign": 1,
+          "cut": {
+            "side": [
+              "i0",
+              "t0",
+              "t2"
+            ],
+            "lower_in": 5,
+            "upper_out": 4,
+            "deficit": 1,
+            "required": 9,
+            "max_flow": 8
+          }
+        }
+      ]
+    }
+  ],
+  "feasible_controls": 3,
+  "strict_integer_cuts": 12,
+  "flow_calls": 15,
+  "zero_tolerance_menu": 3,
+  "resources": {
+    "wall_s": 0.0007618000090587884,
+    "process_cpu_s": 0.0
+  }
+}

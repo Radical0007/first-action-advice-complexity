@@ -1,0 +1,54 @@
+{
+  "source": "Instrumented replay of the archived six-target fleets, with original scores checked.",
+  "groups": [
+    {
+      "n": 100,
+      "candidates": 480,
+      "joint_passes_mean": 3.075,
+      "joint_passes_max": 5,
+      "direction_0_updates_mean": 1.7166666666666666,
+      "direction_0_updates_max": 4,
+      "direction_1_updates_mean": 1.7708333333333333,
+      "direction_1_updates_max": 4,
+      "directional_tests_mean": 5.4875,
+      "directional_tests_max": 8
+    },
+    {
+      "n": 500,
+      "candidates": 480,
+      "joint_passes_mean": 3.0458333333333334,
+      "joint_passes_max": 5,
+      "direction_0_updates_mean": 1.6729166666666666,
+      "direction_0_updates_max": 4,
+      "direction_1_updates_mean": 1.6541666666666666,
+      "direction_1_updates_max": 4,
+      "directional_tests_mean": 5.327083333333333,
+      "directional_tests_max": 8
+    },
+    {
+      "n": 1000,
+      "candidates": 480,
+      "joint_passes_mean": 3.1166666666666667,
+      "joint_passes_max": 5,
+      "direction_0_updates_mean": 1.675,
+      "direction_0_updates_max": 4,
+      "direction_1_updates_mean": 1.8333333333333333,
+      "direction_1_updates_max": 4,
+      "directional_tests_mean": 5.508333333333334,
+      "directional_tests_max": 8
+    },
+    {
+      "n": "all",
+      "candidates": 1440,
+      "joint_passes_mean": 3.0791666666666666,
+      "joint_passes_max": 5,
+      "direction_0_updates_mean": 1.6881944444444446,
+      "direction_0_updates_max": 4,
+      "direction_1_updates_mean": 1.7527777777777778,
+      "direction_1_updates_max": 4,
+      "directional_tests_mean": 5.440972222222222,
+      "directional_tests_max": 8
+    }
+  ],
+  "max_score_difference": 1.366962099069724e-15
+}

@@ -1,0 +1,68 @@
+{
+  "p020": 114,
+  "curves": 103,
+  "vertices": 3,
+  "vertex_actions": [
+    [
+      0,
+      20,
+      15,
+      40,
+      39
+    ],
+    [
+      10,
+      10,
+      15,
+      40,
+      39
+    ],
+    [
+      20,
+      0,
+      15,
+      40,
+      39
+    ]
+  ],
+  "axis_interiors": [
+    4,
+    4,
+    14,
+    30,
+    48
+  ],
+  "feasible_controls": 103,
+  "infeasible_directions": 1030,
+  "max_flow_calls": 1133,
+  "min_cut_deficit": 1,
+  "nondegenerate_control": {
+    "p020": 116,
+    "curves": 103,
+    "vertices": 0,
+    "vertex_actions": [],
+    "axis_interiors": [
+      4,
+      4,
+      14,
+      27,
+      54
+    ],
+    "feasible_controls": 103,
+    "infeasible_directions": 1030,
+    "max_flow_calls": 1133,
+    "min_cut_deficit": 1
+  },
+  "menu_size": 103,
+  "bits": 7,
+  "scale": 20,
+  "failures": 0,
+  "kappa_lb": "103/243",
+  "kappa_lb_decimal": 0.42386831275720166,
+  "kappa_upper_decimal": 0.4472135954999579,
+  "uniform_unrounded_gap_bits": 0.07734792897888133,
+  "resources": {
+    "wall_s": 0.7126196999888634,
+    "process_cpu_s": 0.703125
+  }
+}

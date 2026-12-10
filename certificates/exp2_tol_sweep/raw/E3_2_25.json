@@ -1,0 +1,199 @@
+{
+  "row": {
+    "fleet": "E3",
+    "epsilon_num": 2,
+    "epsilon_den": 25,
+    "epsilon": 0.08,
+    "compatible_pairs": 55,
+    "incompatible_pairs": 0,
+    "total_pairs": 55,
+    "compatibility_rate": 1.0,
+    "failures": 0,
+    "menu_lower": 1,
+    "menu_upper": 1,
+    "bits_lower": 0,
+    "bits_upper": 0,
+    "exact": true,
+    "tested_subsets": 2047,
+    "feasible_subsets": 2047,
+    "uses_action_outside_original": false,
+    "min_menu_using_original_actions": 1,
+    "new_action_required_for_optimum": false,
+    "min_cut_deficit": null,
+    "menu_plans": 11,
+    "wall_s": 0.036859899992123246,
+    "process_cpu_s": 0.03125
+  },
+  "boxes": [
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ],
+    [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        750
+      ]
+    ]
+  ],
+  "menu_masks": [
+    2047
+  ],
+  "original_action_hit_masks": [
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047,
+    2047
+  ]
+}

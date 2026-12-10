@@ -1,0 +1,84 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{amsmath,amssymb,tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+\newcommand{\eps}{\varepsilon}
+\definecolor{ieeeNavy}{RGB}{27,79,138}
+\definecolor{ieeeTeal}{RGB}{19,122,110}
+\definecolor{ieeeAmber}{RGB}{200,82,26}
+\definecolor{ieeeRed}{RGB}{184,52,42}
+\definecolor{ieeeSlate}{RGB}{100,116,139}
+\definecolor{ieeeBgBlue}{RGB}{236,242,250}
+\definecolor{ieeeBgTeal}{RGB}{234,246,244}
+\definecolor{ieeeBgAmber}{RGB}{253,243,234}
+\definecolor{ieeeBgGray}{RGB}{244,246,249}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize, >=Latex]
+\begin{scope}[shift={(0,0)}]
+  \node[anchor=west, font=\footnotesize, text=black] at (-0.42, 2.58) {(a) Ordered skeleton $\Gamma(c,r)$ and slice $H(p_0)$};
+  \def\S{2.12}
+  \fill[ieeeBgGray] (0,0) rectangle (\S,\S);
+  \draw[very thick, ieeeNavy] (0,0) -- (0,\S);
+  \draw[very thick, ieeeNavy] (0.5*\S,0) -- (0.5*\S,\S);
+  \draw[very thick, ieeeNavy] (\S,0) -- (\S,\S);
+  \draw[very thick, ieeeNavy] (0,0) -- (\S,0);
+  \draw[very thick, ieeeNavy] (0,\S) -- (\S,\S);
+  \draw[thick, dashed, ieeeRed] (0.08, 0.5*\S) -- (0.5*\S-0.08, 0.5*\S);
+  \draw[thick, dashed, ieeeRed] (0.5*\S+0.08, 0.5*\S) -- (\S-0.08, 0.5*\S);
+  \fill[ieeeTeal, opacity=0.20] (0.16*\S, 0.84*\S) -- (0.84*\S, 0.16*\S) -- (0.89*\S, 0.21*\S) -- (0.21*\S, 0.89*\S) -- cycle;
+  \draw[very thick, ieeeAmber] (-0.10, \S+0.10) -- (\S+0.10, -0.10);
+  \foreach \x in {0, 0.5, 1} {\foreach \y in {0, 0.5, 1} {\fill[white] (\x*\S, \y*\S) circle (1.6pt); \draw[thick, ieeeNavy] (\x*\S, \y*\S) circle (1.6pt);}}
+  \fill[ieeeNavy] (0, \S) circle (2.6pt);
+  \fill[ieeeNavy] (0.5*\S, 0.5*\S) circle (2.6pt);
+  \fill[ieeeNavy] (\S, 0) circle (2.6pt);
+  \node[diamond, fill=ieeeTeal, draw=white, thick, inner sep=1.6pt] (off) at (0.33*\S, 0.67*\S) {};
+  \node[anchor=west, text=ieeeAmber, font=\scriptsize] at (\S+0.08, -0.08) {$H(p_0)$};
+  \node[below] at (0, -0.04) {$0$};
+  \node[below] at (0.5*\S, -0.04) {$r_1$};
+  \node[below] at (\S, -0.04) {$c_1$};
+  \node[left] at (-0.04, 0) {$0$};
+  \node[left] at (-0.04, 0.5*\S) {$r_2$};
+  \node[left] at (-0.04, \S) {$c_2$};
+  \node[below] at (0.5*\S, -0.32) {Earlier EV $a_1$ ($T_1\le T_2$)};
+  \node[rotate=90, above] at (-0.38, 0.5*\S) {Later EV $a_2$};
+
+  \draw[draw=ieeeSlate!55, fill=white, rounded corners=1.2pt] (2.65, 0.34) rectangle (5.42, 2.04);
+  \draw[very thick, ieeeNavy] (2.78, 1.84) -- (3.12, 1.84);
+  \node[anchor=west] at (3.18, 1.84) {$\Gamma(c,r)$ edges};
+  \draw[thick, dashed, ieeeRed] (2.78, 1.52) -- (3.12, 1.52);
+  \node[anchor=west] at (3.18, 1.52) {Excluded ($a_2{=}r_2$)};
+  \draw[very thick, ieeeAmber] (2.78, 1.20) -- (3.12, 1.20);
+  \node[anchor=west] at (3.18, 1.20) {Slice $H(p_0)$};
+  \fill[ieeeNavy] (2.95, 0.88) circle (2.2pt);
+  \node[anchor=west] at (3.18, 0.88) {$\Gamma(c,r)\cap H(p_0)$};
+  \node[diamond, fill=ieeeTeal, draw=white, inner sep=1.3pt] at (2.95, 0.56) {};
+  \node[anchor=west] at (3.18, 0.56) {$\eps>0$ off-skeleton};
+\end{scope}
+
+\begin{scope}[shift={(6.62,0)}]
+  \node[anchor=west, font=\footnotesize, text=black] at (-0.28, 2.58) {(b) Four-class $(S,L,H,M)$ partition at $K=\lceil 1/\eps\rceil$};
+  \def\W{7.40}
+  \def\H{2.12}
+  \def\KX{3.40}
+  \def\KY{1.04}
+  \fill[ieeeBgAmber] (0, 0) rectangle (\KX, \KY);
+  \fill[ieeeBgTeal]  (0, \KY) rectangle (\KX, \H);
+  \fill[ieeeBgBlue]  (\KX, 0) rectangle (\W, \KY);
+  \fill[ieeeBgGray]  (\KX, \KY) rectangle (\W, \H);
+  \draw[->, thick, black] (0,0) -- (\W+0.20, 0) node[right] {$m_j$};
+  \draw[->, thick, black] (0,0) -- (0, \H+0.18) node[left] {$h_j$};
+  \node[below] at (0.5*\W, -0.32) {Integer duration $m_j$ of virtual task};
+  \node[rotate=90, above] at (-0.34, 0.5*\H) {Idle slack $h_j$};
+  \draw[thick, dashed, ieeeSlate] (\KX, 0) -- (\KX, \H);
+  \draw[thick, dashed, ieeeSlate] (0, \KY) -- (\W, \KY);
+  \node[below, text=ieeeSlate] at (\KX, -0.04) {$K$};
+  \node[left, text=ieeeSlate] at (-0.04, \KY) {$K$};
+
+  \node[align=center] at (1.50, 0.52) {\textbf{\textcolor{ieeeAmber}{Class $S$}} ($m_j,h_j\le K$)\\$K$-grid prop. ($\le K^2$)};
+  \node[align=center] at (1.58, 1.64) {\textbf{\textcolor{ieeeTeal}{Class $L$}} ($m_j\le K<h_j$)\\\textbf{EDF} ($\rho_g=V_g{-}x_g$)};
+  \node[align=center] at (5.68, 0.52) {\textbf{\textcolor{ieeeNavy}{Class $H$}} ($h_j\le K<m_j$)\\\textbf{LDF} ($\rho_g=x_g$)};
+  \node[align=center] at (5.56, 1.64) {\textbf{\textcolor{ieeeSlate}{Class $M$}} ($m_j,h_j>K$)\\Prop.\ ($\le C_{M,t}/K$)};
+
+  \draw[<->, very thick, ieeeRed] (2.68, 1.28) to[out=-20, in=160] node[midway, fill=white, inner sep=1.1pt, rounded corners=1.2pt, draw=ieeeRed!65, text=ieeeRed, font=\tiny] {$(R_L{+}\delta,\,R_H{+}\delta)$} (4.42, 0.78);
+\end{scope}
+\end{tikzpicture}
+\end{document}
