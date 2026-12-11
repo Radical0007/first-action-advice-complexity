@@ -1,6 +1,6 @@
 # Proof details and boundary cases
 
-The notation and the theorem numbers follow the compact manuscript. An exact fiber contains the first actions of every physical disaggregation of a specified aggregate trajectory. A menu must intersect every fiber. The quantifier over fibers applies at a fixed public fleet and fixed $p_0$. [Extended technical report, Appendices A and B](EXTENDED_TECHNICAL_REPORT.pdf)
+Fix a fleet and its current aggregate target $p_0$. For a given feasible aggregate trajectory, the exact fiber is the set of first actions that extend to a schedule tracking the entire trajectory exactly. A menu suffices if it contains at least one action in every such fiber. The theorem and proposition numbers follow the ten-page manuscript. [Extended technical report, Appendices A and B](EXTENDED_TECHNICAL_REPORT.pdf)
 
 ## Theorem 1. Ordered skeleton equivalence
 
@@ -21,7 +21,9 @@ For necessity take one fleet for the whole section, $m_i=4i$, $T_i=8i$, $d_i=m_i
 
 The first block needs three to five higher slots. Later increments $k_i-k_{i-1}$ lie between one and seven, with at most five needed in the tied block. Taking that many earliest untied slots in each block realizes all prefix counts simultaneously. In any decomposition of the resulting aggregate, the sum of vehicle objectives attains the sum of their separate maxima. Each vehicle therefore attains its own maximum. Every first coordinate except the possible tied coordinate is fixed by that order, and the first-slot total fixes the last one. This proves singleton necessity including all endpoint cases. [Exact construction](../src/exact_certificates/skeleton/construct.py) · [Zero-tolerance witnesses](../certificates/skeleton/curves.jsonl)
 
-**Proposition 1.** With windows $\{0,1\}$ and $\{0,2\}$ and unit energy and capacity, $p(a)=(1,1-a,a)$ forces $(a,1-a)$ at time zero. Slot two fixes the second vehicle's future energy and slot one fixes the first vehicle's future energy. Varying $a$ over the unit interval gives infinitely many singleton fibers. This example requires intermittent availability.
+## Proposition 1. Intermittent availability
+
+With windows $\{0,1\}$ and $\{0,2\}$ and unit energy and capacity, $p(a)=(1,1-a,a)$ forces $(a,1-a)$ at time zero. Slot two fixes the second vehicle's future energy and slot one fixes the first vehicle's future energy. Varying $a$ over the unit interval gives infinitely many singleton fibers. This example requires intermittent availability.
 
 ## Theorem 2. Exact extrema and the prefix recurrence
 
@@ -84,4 +86,6 @@ For the two unit-rate vehicles with $T=(1,3)$, $d=(1,2)$ and $p_0=1$, write $a$ 
 
 For a balanced word $s$, set the first bit $s_0=0$ as an auxiliary initial value and use $1+s_{i-1}-s_i$ ON slots in the pair $(2i-1,2i)$. The prefix to $2i$ then contains exactly $i-s_i$ ON slots. With initial power $s_i$ every vehicle meets energy $i$. Across slots the total ON capacity is $k^2/2$ and OFF capacity is $k^2/2+k$. For two words, summing energy over the differing one-to-zero coordinates yields precisely the separation inequality in the table. [Staircase and clone audit](../src/exact_certificates/exp3_coding_lb/audit.py) · [Integer clone witnesses](../certificates/exp3_coding_lb/clones.jsonl)
 
-**Proposition 2.** Both endpoints use identical public inputs to build the ordered codebook. If every candidate score has absolute error at most $\delta$, the encoder's tie band $\tau$ gives $s_{\rm selected}\le s_{\rm anchor}+\tau+2\delta$. The inequality compares actions at the same state. [Encoder and tie rule](ALGORITHM_SPEC.md)
+## Proposition 2. Shared codebook and score bound
+
+The encoder and decoder use the same public inputs to build the ordered codebook. If every candidate score has absolute error at most $\delta$, the encoder's tie band $\tau$ gives $s_{\rm selected}\le s_{\rm anchor}+\tau+2\delta$. The inequality compares actions at the same state. [Encoder and tie rule](ALGORITHM_SPEC.md)

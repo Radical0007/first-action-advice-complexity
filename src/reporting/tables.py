@@ -55,16 +55,16 @@ def exact(s2, s3):
     pairs = comb(e5["curves"],2)
     grid = []
     for eps in sorted(maps["E3"]):
-        row, status = [str(eps), num(100*float(eps))+"%"], "archived sweep"
+        row, status = [str(eps), num(100*float(eps))+"%"], "original sweep"
         for fam in ("E3","E4","E5"):
             r = maps[fam].get(eps)
             if r:
                 n, yes, no = (r[k] for k in ("menu_upper","compatible_pairs","incompatible_pairs"))
                 if fam=="E5" and eps in updated:
-                    n, status = updated[eps], "archived refinement"
+                    n, status = updated[eps], "original refinement"
             elif eps==Fraction(ext["epsilon"]):
                 n,yes = ext["menu_size"],ext["compatible_pairs"]
-                no,status = pairs-yes,"release certificate"
+                no,status = pairs-yes,"additional certificate"
             else:
                 if str(eps) not in ext["nested_tolerances"]:
                     raise ValueError("Missing grid cell")
@@ -86,10 +86,10 @@ def exact(s2, s3):
         table(["E5 scaled first total","Vertices","Interior crossings","Plans","Strict cuts","Min integer deficit"],
               ([r["p020"],r["vertices"],sum(r["axis_interiors"]),r["feasible_controls"],r["infeasible_directions"],r["min_cut_deficit"]] for r in (e5,e5["nondegenerate_control"]))),
         "Each cell gives the exact finite-family menu size and compatible / incompatible unordered pair counts. At zero tolerance there is also a matching global upper bound. "
-        "[Archived sweep](../certificates/exp2_tol_sweep/raw) · [Grid completion](../certificates/grid_completion)",
+        "[Original tolerance sweep](../certificates/exp2_tol_sweep/raw) · [Additional E5 certificates](../certificates/grid_completion)",
         table(["Exact tolerance","Band","E3 menu · yes/no","E4 menu · yes/no","E5 menu · yes/no","E5 evidence"],grid),
-        f"The original E5 sweep contains {len(sweep['sweeps']['E5'])} bands. The release certificate at {ext['epsilon']} reconstructs the pair facets "
-        f"from archived singleton curves. The two rows marked nesting reuse the single common action at {ext['nested_source_tolerance']}.",
+        f"The original E5 sweep covers {len(sweep['sweeps']['E5'])} tolerances. For the additional entry at {ext['epsilon']}, a separate certificate reconstructs the pair facets "
+        f"from the stored singleton curves. The two rows marked nesting reuse the common action at {ext['nested_source_tolerance']}, which remains feasible at both larger tolerances.",
         measured(sweep["critical"]["step_transitions"],"E3 transition=epsilon|Menu immediately below=menu_before|Menu at threshold=menu_at|Bits at threshold=bits_at"),
         f"The sweep audit verifies {a['e3_exact_subfamily_thresholds']:,} E3 subfamily thresholds, {a['exact_projection_pair_checks']:,} E4/E5 pair projections, "
         f"{a['positive_pair_plans']:,} positive pair plans, {a['hoffman_cuts']:,} strict cuts, {a['grid_menu_plans']:,} grid assignments and "

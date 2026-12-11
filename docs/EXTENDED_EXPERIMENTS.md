@@ -1,6 +1,6 @@
 # Extended experiments
 
-Each table is generated from machine-readable records. Paired gains use comparator error minus A4C error, in percentage points (pp). Positive gains favor A4C. Fractions and counts are exact. Decimal formatting applies only to this document. [Round 2](../results/SUMMARY_ALL.json) · [Round 3](../results/summary_round3.json) · [Source checks](../results/source_checks.json)
+The tables use the same fleets, profiles and workdays as the paper. For a paired comparison, the gain is the comparator’s tracking error minus A4C’s tracking error, in percentage points (pp). A positive gain favors A4C. Fractions and counts are exact. The JSON records give the unrounded measurements. [Fleet and replay results](../results/SUMMARY_ALL.json) · [Equal-budget comparisons, sampling and latency](../results/summary_round3.json) · [Source checksums](../results/source_checks.json)
 
 ## Exact fibers, menus and cuts
 
@@ -17,28 +17,28 @@ Example 1 has 3 plans, 12 strict coordinate cuts and 3 singleton first actions. 
 | 114 | 3 | 100 | 103 | 1030 | 1 |
 | 116 | 0 | 103 | 103 | 1030 | 1 |
 
-Each cell gives the exact finite-family menu size and compatible / incompatible unordered pair counts. At zero tolerance there is also a matching global upper bound. [Archived sweep](../certificates/exp2_tol_sweep/raw) · [Grid completion](../certificates/grid_completion)
+Each cell gives the exact finite-family menu size and compatible / incompatible unordered pair counts. At zero tolerance there is also a matching global upper bound. [Original tolerance sweep](../certificates/exp2_tol_sweep/raw) · [Additional E5 certificates](../certificates/grid_completion)
 
 | Exact tolerance | Band | E3 menu · yes/no | E4 menu · yes/no | E5 menu · yes/no | E5 evidence |
 | --- | --- | --- | --- | --- | --- |
-| 0 | 0.0000% | 11 · 0/55 | 33 · 0/528 | 103 · 0/5253 | archived sweep |
-| 1/1000 | 0.1000% | 11 · 0/55 | 33 · 0/528 | 83 · 29/5224 | release certificate |
-| 1/500 | 0.2000% | 11 · 0/55 | 27 · 8/520 | 70 · 90/5163 | archived sweep |
-| 1/200 | 0.5000% | 8 · 3/52 | 15 · 45/483 | 17 · 1055/4198 | archived refinement |
-| 1/100 | 1.0000% | 6 · 10/45 | 7 · 230/298 | 4 · 3612/1641 | archived refinement |
-| 3/200 | 1.5000% | 5 · 15/40 | 4 · 376/152 | 2 · 5119/134 | archived sweep |
-| 1/50 | 2.0000% | 2 · 37/18 | 2 · 520/8 | 1 · 5253/0 | archived sweep |
-| 3/100 | 3.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
+| 0 | 0.0000% | 11 · 0/55 | 33 · 0/528 | 103 · 0/5253 | original sweep |
+| 1/1000 | 0.1000% | 11 · 0/55 | 33 · 0/528 | 83 · 29/5224 | additional certificate |
+| 1/500 | 0.2000% | 11 · 0/55 | 27 · 8/520 | 70 · 90/5163 | original sweep |
+| 1/200 | 0.5000% | 8 · 3/52 | 15 · 45/483 | 17 · 1055/4198 | original refinement |
+| 1/100 | 1.0000% | 6 · 10/45 | 7 · 230/298 | 4 · 3612/1641 | original refinement |
+| 3/200 | 1.5000% | 5 · 15/40 | 4 · 376/152 | 2 · 5119/134 | original sweep |
+| 1/50 | 2.0000% | 2 · 37/18 | 2 · 520/8 | 1 · 5253/0 | original sweep |
+| 3/100 | 3.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
 | 1/25 | 4.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | nesting |
-| 1/20 | 5.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
+| 1/20 | 5.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
 | 3/50 | 6.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | nesting |
-| 2/25 | 8.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
-| 1/10 | 10.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
-| 3/20 | 15.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
-| 1/5 | 20.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
-| 1/4 | 25.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | archived sweep |
+| 2/25 | 8.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
+| 1/10 | 10.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
+| 3/20 | 15.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
+| 1/5 | 20.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
+| 1/4 | 25.0000% | 1 · 55/0 | 1 · 528/0 | 1 · 5253/0 | original sweep |
 
-The original E5 sweep contains 13 bands. The release certificate at 1/1000 reconstructs the pair facets from archived singleton curves. The two rows marked nesting reuse the single common action at 3/100.
+The original E5 sweep covers 13 tolerances. For the additional entry at 1/1000, a separate certificate reconstructs the pair facets from the stored singleton curves. The two rows marked nesting reuse the common action at 3/100, which remains feasible at both larger tolerances.
 
 | E3 transition | Menu immediately below | Menu at threshold | Bits at threshold |
 | --- | --- | --- | --- |

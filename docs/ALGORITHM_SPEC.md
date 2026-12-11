@@ -1,6 +1,6 @@
 # Deterministic dispatch and informed encoding
 
-At slot $t$ the decoder knows the ordered live-vehicle vector, its rates $c_i>0$, residual demands $d_i$, last available slot offsets $T_i$, and its current aggregate reference. Slots are indexed from zero, so a vehicle with $T_i=0$ leaves after the current slot. Stable vehicle ID means the public row index. Rendezvous on the same row order and floating-point implementation is part of the protocol.
+The encoder and decoder construct the same menu from the current aggregate target and the vehicles present at slot $t$. For vehicle $i$, they know its charging rate $c_i>0$, remaining demand $d_i$ and last available slot, expressed as an offset $T_i$ from $t$. A vehicle with $T_i=0$ leaves after the current slot. Both sides use the same floating-point arithmetic and the same row order. A vehicle’s row index serves as its stable ID.
 
 ## Physical box and silent anchors
 
@@ -8,10 +8,10 @@ Set $\ell_i=\max(0,d_i-T_i c_i)$ and $u_i=\min(c_i,d_i)$. The implementation rep
 
 | Public anchor | Ascending key | Units |
 |---|---|---|
-| LLF-E (`LLF-Energy`, historical `LLF`) | $(T_i+1)c_i-d_i$ | energy per slot convention |
+| LLF-E (`LLF-Energy` or `LLF` in the results) | $(T_i+1)c_i-d_i$ | energy (one-slot time step) |
 | LLF-T (`LLF-Time`) | $(T_i+1)-d_i/c_i$ | slots |
 
-The replay uses integrated energy and per-slot energy limits for the same operations. Every reported rolling error uses the original reference before the current-slot feasibility clip. Rows are never reordered by a private future state. [Priority dispatch and water filling](../src/common/control.py) · [Anchor selection and public menus](../src/fleet_and_dispatch/round3/menus.py)
+The replay applies the same rule in energy units using the energy limit for each slot. It measures rolling error against the original reference $p_t$, before clipping. Only public inputs determine the row order. [Priority dispatch and water filling](../src/common/control.py) · [Anchor selection and public menus](../src/fleet_and_dispatch/round3/menus.py)
 
 ## A4C candidate generation
 
@@ -67,7 +67,7 @@ Given candidate scores $s_j$, send zero whenever $s_0\le\min_j s_j+10^{-4}$. Oth
 
 ## Equal-budget Portfolio and Convex menus
 
-The suffix E or T selects the prepended LLF-E or LLF-T anchor. For both suffixes the interior pool uses the archived fixed rule list. All deterministic competitors share the projection, grid, rate-normalized pruning and encoder above.
+The E and T variants place LLF-E and LLF-T, respectively, in row zero. Within each menu family, both variants draw the remaining candidates from the same ordered list. Portfolio and Convex use the same projection, rounding grid, rate-normalized pruning and encoder as A4C.
 
 | Candidate | Construction |
 |---|---|
@@ -107,7 +107,7 @@ While candidates remain active:
 
 The two zero-count recurrences are $D_t^0(0)=0$ and $D_t^1(0)=D_{t-1}^1(0)-p_t-e_1C_t$. The guard raises an error for a deficit above $10^{-9}$ on zero weight. With $\eta=10^{-10}$ and an exact DP maximum at most $\eta$, every remaining positive-weight ratio can exceed the current value by at most $\eta/\min_{t:C_t>0}C_t$, up to floating-point error. Precomputing $\phi$ costs $O(nT)$ per candidate, with $O(T^2)$ per fractional pass. [Rank computation, score and denominator recurrences](../src/common/transport.py)
 
-The archived timing summaries store times and scores. The following pass counts come from instrumenting the same deterministic targets and comparing every recomputed candidate score with its archived value. One joint pass evaluates both directions for an active candidate, including its stopping pass. Directional tests count improving updates in each direction plus one terminal test per direction. The instrumentation runs outside the timing measurements. [Diagnostic replay](../src/fleet_and_dispatch/round3/iteration_statistics.py) · [Replay measurements](../results/iteration_statistics.json)
+The timing runs recorded elapsed times and candidate scores. To count the passes below, the diagnostic reruns the same targets and checks every candidate score against its recorded value. One joint pass evaluates both directions for an active candidate, including its stopping pass. Directional tests count improving updates in each direction plus one terminal test per direction. The instrumentation runs outside the timing measurements. [Diagnostic replay](../src/fleet_and_dispatch/round3/iteration_statistics.py) · [Replay measurements](../results/iteration_statistics.json)
 
 <!-- iterations -->
 

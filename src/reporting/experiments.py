@@ -36,9 +36,10 @@ def render():
     d_compare = [r for r in core["single_pairs"] if r["cohort"].startswith("D-") and r["comparator"]=="Priority-Portfolio-Menu" and r["a4c_bits"]==3]
     legacy = m["exp5_controller"]
     out=["# Extended experiments",
-         "Each table is generated from machine-readable records. Paired gains use comparator error minus A4C error, in percentage points (pp). "
-         "Positive gains favor A4C. Fractions and counts are exact. Decimal formatting applies only to this document. "
-         "[Round 2](../results/SUMMARY_ALL.json) · [Round 3](../results/summary_round3.json) · [Source checks](../results/source_checks.json)",
+         "The tables use the same fleets, profiles and workdays as the paper. For a paired comparison, the gain is the comparator’s "
+         "tracking error minus A4C’s tracking error, in percentage points (pp). A positive gain favors A4C. Fractions and counts are exact. "
+         "The JSON records give the unrounded measurements. [Fleet and replay results](../results/SUMMARY_ALL.json) · "
+         "[Equal-budget comparisons, sampling and latency](../results/summary_round3.json) · [Source checksums](../results/source_checks.json)",
          *exact(s2,s3),
          "## Sampled boundary profiles and fleet scaling",
          f"The nested prefixes use {samp['fleets']} fixed depots and {samp['distinct_boundary_profiles']:,} distinct profiles. "

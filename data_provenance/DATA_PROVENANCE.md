@@ -24,7 +24,7 @@ The nominal sample has 30 static snapshots and 1,800 static profiles. The dynami
 | OPSD quarter-hour CSV | 112072477 | `194f3ee7d110d04389751602132899172cdd8b7ca73c07d6e9009ddac066b2a1` |
 | JPL equipment configuration | 5991 | `0a8c9de3c972995dd323e3c2a976bff8511b795553f3926b60251b5418d6140d` |
 
-Each ACN receipt identifies the query URL, retrieval time, page count or row count, byte size and compressed-file hash. The companion index hashes decompressed response bytes for repeat downloads with different gzip headers. [Complete machine inventory](data_provenance.json) · [Decompressed page hashes](acn_payload_hashes.json)
+Each ACN receipt identifies the query URL, retrieval time, page count or row count, byte size and compressed-file hash. The companion index hashes decompressed response bytes for repeat downloads with different gzip headers. [Download records](data_provenance.json) · [Decompressed page hashes](acn_payload_hashes.json)
 
 ## Reacquisition
 
@@ -37,4 +37,4 @@ python src/real_trace_replay/exp6_real_trace/run.py
 python src/real_trace_replay/exp6b_congested_real_trace/run.py
 ```
 
-Synthetic fleet experiments that require only grid shapes can use `download.py --grid-only`. [Execution order](../README.md)
+Synthetic fleet experiments that require only grid shapes can use `download.py --grid-only`. [Dispatch and replay commands](../docs/REPRODUCTION.md#run-the-full-dispatch-and-replay-experiments)
