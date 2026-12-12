@@ -1,0 +1,76 @@
+[
+  {
+    "fleet": "A107",
+    "initial_pass": false,
+    "initial_gap": 231891062350,
+    "initial_subset": 15,
+    "sufficient": true,
+    "iterations": 3,
+    "cut_count": 27
+  },
+  {
+    "fleet": "B111",
+    "initial_pass": true,
+    "initial_gap": -1095263000000,
+    "initial_subset": 8388608,
+    "sufficient": true,
+    "iterations": 1,
+    "cut_count": 0
+  },
+  {
+    "fleet": "A112",
+    "initial_pass": false,
+    "initial_gap": 3075166493150,
+    "initial_subset": 16777200,
+    "sufficient": false,
+    "lower_bound": 0.02071343254861,
+    "iterations": 2,
+    "cut_count": 31
+  },
+  {
+    "fleet": "A114",
+    "initial_pass": true,
+    "initial_gap": -837000000000,
+    "initial_subset": 8388608,
+    "sufficient": true,
+    "iterations": 1,
+    "cut_count": 0
+  },
+  {
+    "fleet": "A116",
+    "initial_pass": false,
+    "initial_gap": 6752401654500,
+    "initial_subset": 15,
+    "sufficient": true,
+    "iterations": 5,
+    "cut_count": 48
+  },
+  {
+    "fleet": "A117",
+    "initial_pass": false,
+    "initial_gap": 14602847722350,
+    "initial_subset": 127,
+    "sufficient": false,
+    "lower_bound": 0.0229229632663911,
+    "iterations": 2,
+    "cut_count": 36
+  },
+  {
+    "fleet": "B117",
+    "initial_pass": true,
+    "initial_gap": -1294799000000,
+    "initial_subset": 8388608,
+    "sufficient": true,
+    "iterations": 1,
+    "cut_count": 0
+  },
+  {
+    "fleet": "B118",
+    "initial_pass": true,
+    "initial_gap": -1262056000000,
+    "initial_subset": 8388608,
+    "sufficient": true,
+    "iterations": 1,
+    "cut_count": 0
+  }
+]

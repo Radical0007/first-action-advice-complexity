@@ -1,0 +1,42 @@
+{
+  "prior_file": "certification/independent_zero/results.json",
+  "prior_sha256": "510b629807bfd34f206c29791fa913a3cc1fe923eebfa8c1748fcb5ffda95069",
+  "items": {
+    "A107": {
+      "signed_gap": -364000000000,
+      "masks": 16777216,
+      "original_pass": false,
+      "sha256": "21adc22578b903ecf1a34e9453cfe840dbbb20bd84fbee16a8e5ed67eadf3620"
+    },
+    "A114": {
+      "signed_gap": -837000000000,
+      "masks": 16777216,
+      "original_pass": true,
+      "sha256": "1812ff5fc27427de40dc13c6551a3a5b4313c0f8c0499b80d13431f37ff5d4f0"
+    },
+    "A116": {
+      "signed_gap": -162714821000,
+      "masks": 16777216,
+      "original_pass": false,
+      "sha256": "5d14154efcc38440dd845479720d39ec6dce45827a8baaf3dba25c444cd08350"
+    },
+    "B111": {
+      "signed_gap": -1095263000000,
+      "masks": 16777216,
+      "original_pass": true,
+      "sha256": "23c7f20a89e1734b33767636283a9f6bc3953e9719173b0010aff82ff631c6a2"
+    },
+    "B117": {
+      "signed_gap": -1294799000000,
+      "masks": 16777216,
+      "original_pass": true,
+      "sha256": "37ba1a76267853586dd553e66e91ec3793e6e4f2a1e1939192a4dfaa7122a80a"
+    },
+    "B118": {
+      "signed_gap": -1262056000000,
+      "masks": 16777216,
+      "original_pass": true,
+      "sha256": "ef008e0b63e4b72e3c35cdeb806828573ca04363a5d935181bc4f69b85b4d7d2"
+    }
+  }
+}

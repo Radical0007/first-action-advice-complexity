@@ -1,0 +1,7 @@
+denominator,scenario,llf_pct,first_pct,a4c_pct,portfolio_pct,llf_days,first_days,a4c_days,portfolio_days,llf_minus_a4c_pp,ci_low_pp,ci_high_pp
+site,Nominal,0.26,0.014,0.014,0.0,19,20,20,20,0.25,0.0,0.63
+site,Stress-2.5x,2.328,2.186,1.564,1.123,11,13,14,17,0.76,0.11,1.48
+site,Stress-Derate50,2.065,1.842,1.265,1.146,12,14,15,16,0.8,0.2,1.54
+online,Nominal,2.54,0.1,0.49,0.0,17,20,19,20,2.05,0.0,4.79
+online,Stress-2.5x,9.51,9.92,10.99,7.99,11,12,13,13,-1.47,-6.82,1.92
+online,Stress-Derate50,9.25,12.84,12.72,13.66,10,11,12,10,-3.47,-12.2,4.4

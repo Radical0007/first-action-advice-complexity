@@ -1,0 +1,54 @@
+{
+  "all": {
+    "minimax": 14939,
+    "fixed": 14449,
+    "selected": 17936,
+    "both": 5806,
+    "only_top": 8643,
+    "only_other": 3487,
+    "neither": 64
+  },
+  "pairs": {
+    "minimax": 11385,
+    "fixed": 10895,
+    "selected": 14382,
+    "both": 5806,
+    "only_top": 5089,
+    "only_other": 3487,
+    "neither": 18
+  },
+  "singleton": {
+    "minimax": 3554,
+    "fixed": 3554,
+    "selected": 3554,
+    "both": 0,
+    "only_top": 3554,
+    "only_other": 0,
+    "neither": 46
+  },
+  "pairs_A": {
+    "minimax": 5862,
+    "fixed": 5427,
+    "selected": 6732,
+    "both": 3459,
+    "only_top": 1968,
+    "only_other": 1305,
+    "neither": 18
+  },
+  "pairs_B": {
+    "minimax": 5523,
+    "fixed": 5468,
+    "selected": 7650,
+    "both": 2347,
+    "only_top": 3121,
+    "only_other": 2182,
+    "neither": 0
+  },
+  "public_upper_bound_bits_by_K": {
+    "10": 68,
+    "20": 135,
+    "25": 169,
+    "50": 335,
+    "100": 665
+  }
+}

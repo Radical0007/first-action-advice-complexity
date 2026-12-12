@@ -1,0 +1,675 @@
+{
+  "status": "verified",
+  "totals": {
+    "originals": 8,
+    "original_pass": 4,
+    "witness_pass": 6,
+    "impossible_by_dual": 2,
+    "subset_action_pairs": 234881024
+  },
+  "units": {
+    "input_ticks_per_unit": 10000,
+    "action_ticks_per_unit": 10000000000,
+    "rank_star_W_p0_and_reference": "input ticks",
+    "rank_fixed": "action ticks",
+    "signed_gap": "(50*(rank_star-rank_fixed) - min(W,W_complement)) in action ticks",
+    "masks": "bit 0 is slot 1",
+    "proper_maximum": "excludes empty and full sets only"
+  },
+  "results": {
+    "A107": {
+      "T": 24,
+      "n": 100,
+      "p0": 4577192,
+      "original": {
+        "positive": 1,
+        "zero": 2,
+        "negative": 16777213,
+        "ties": 1,
+        "all_subsets": 16777216,
+        "passes": false,
+        "proper_maximum": {
+          "mask": 15,
+          "selected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W": 38243000,
+          "W_complement": 97372000,
+          "rank_star": 35142572,
+          "rank_fixed": 34373074178753,
+          "signed_gap": 231891062350
+        }
+      },
+      "violating_reference": [
+        4577192,
+        9625000,
+        9310206,
+        8387968,
+        7819398,
+        6176605,
+        5768474,
+        5154596,
+        4194239,
+        3589506,
+        3033207,
+        2714403,
+        2126907,
+        1880485,
+        1573337,
+        1125744,
+        720343,
+        318059,
+        242097,
+        219000,
+        97318,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 364000,
+          "W_complement": 135251000,
+          "rank_star": 364000,
+          "rank_fixed": 364000000000,
+          "signed_gap": -364000000000
+        }
+      },
+      "witness_is_original": false,
+      "zero_bits": true
+    },
+    "A112": {
+      "T": 24,
+      "n": 100,
+      "p0": 3963897,
+      "original": {
+        "positive": 55,
+        "zero": 2,
+        "negative": 16777159,
+        "ties": 1,
+        "all_subsets": 16777216,
+        "passes": false,
+        "proper_maximum": {
+          "mask": 16777200,
+          "selected": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "W": 78257000,
+          "W_complement": 34746000,
+          "rank_star": 56204067,
+          "rank_fixed": 55447643670137,
+          "signed_gap": 3075166493150
+        }
+      },
+      "violating_reference": [
+        3963897,
+        2711170,
+        1416633,
+        569015,
+        130195,
+        7701000,
+        7180391,
+        6682488,
+        5726966,
+        5108738,
+        4554271,
+        3767753,
+        2992213,
+        2550174,
+        2401768,
+        1715000,
+        1594563,
+        1244429,
+        841000,
+        582064,
+        512000,
+        442683,
+        342060,
+        264506,
+        0
+      ],
+      "dual": {
+        "cut_count": 31,
+        "nonzero_auxiliary": 11,
+        "nonzero_cuts": [
+          {
+            "mask": 16777200,
+            "weight": 129545425,
+            "rank_star": 56204067,
+            "min_W": 34746000,
+            "maximizing_reference": [
+              3963897,
+              2711170,
+              1416633,
+              569015,
+              130195,
+              7701000,
+              7180391,
+              6682488,
+              5726966,
+              5108738,
+              4554271,
+              3767753,
+              2992213,
+              2550174,
+              2401768,
+              1715000,
+              1594563,
+              1244429,
+              841000,
+              582064,
+              512000,
+              442683,
+              342060,
+              264506,
+              0
+            ]
+          },
+          {
+            "mask": 31,
+            "weight": 129545425,
+            "rank_star": 36844283,
+            "min_W": 42447000,
+            "maximizing_reference": [
+              3963897,
+              8723000,
+              8481338,
+              7637419,
+              6455295,
+              5547231,
+              4023365,
+              3597484,
+              3117293,
+              2911068,
+              2385572,
+              2185408,
+              1605183,
+              985691,
+              771215,
+              694000,
+              660719,
+              513941,
+              310802,
+              257000,
+              132567,
+              35489,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "eta_coefficient": 7975000,
+        "constant": 459636624716025,
+        "box_min_including_constant": 207134325486100,
+        "numerator": 207134325486100,
+        "denominator": 10000000000000000,
+        "strict_margin_50num_minus_den": 356716274305000,
+        "direct_two_cut_numerator": 1598932,
+        "direct_two_cut_denominator": 77193000,
+        "direct_two_cut_fraction": "399733/19298250",
+        "direct_margin_50num_minus_den": 2753600
+      },
+      "zero_bits": false
+    },
+    "A114": {
+      "T": 24,
+      "n": 100,
+      "p0": 4222195,
+      "original": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 837000,
+          "W_complement": 135329000,
+          "rank_star": 837000,
+          "rank_fixed": 837000000000,
+          "signed_gap": -837000000000
+        }
+      },
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 837000,
+          "W_complement": 135329000,
+          "rank_star": 837000,
+          "rank_fixed": 837000000000,
+          "signed_gap": -837000000000
+        }
+      },
+      "witness_is_original": true,
+      "zero_bits": true
+    },
+    "A116": {
+      "T": 24,
+      "n": 100,
+      "p0": 5732606,
+      "original": {
+        "positive": 166,
+        "zero": 2,
+        "negative": 16777048,
+        "ties": 1,
+        "all_subsets": 16777216,
+        "passes": false,
+        "proper_maximum": {
+          "mask": 15,
+          "selected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W": 39495000,
+          "W_complement": 95808000,
+          "rank_star": 35612165,
+          "rank_fixed": 34687216966910,
+          "signed_gap": 6752401654500
+        }
+      },
+      "violating_reference": [
+        5732606,
+        10011000,
+        9876242,
+        8647676,
+        7077247,
+        5240184,
+        4268060,
+        3747802,
+        3258709,
+        2312937,
+        2121116,
+        1964126,
+        1494102,
+        1427000,
+        1300528,
+        835708,
+        564043,
+        338529,
+        235846,
+        188956,
+        111357,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 1,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 7,
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "W": 30033000,
+          "W_complement": 105270000,
+          "rank_star": 28534918,
+          "rank_fixed": 27937512296420,
+          "signed_gap": -162714821000
+        }
+      },
+      "witness_is_original": false,
+      "zero_bits": true
+    },
+    "A117": {
+      "T": 24,
+      "n": 100,
+      "p0": 4295057,
+      "original": {
+        "positive": 659,
+        "zero": 2,
+        "negative": 16776555,
+        "ties": 1,
+        "all_subsets": 16777216,
+        "passes": false,
+        "proper_maximum": {
+          "mask": 127,
+          "selected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "W": 60827000,
+          "W_complement": 56103000,
+          "rank_star": 51126982,
+          "rank_fixed": 49712865045553,
+          "signed_gap": 14602847722350
+        }
+      },
+      "violating_reference": [
+        4295057,
+        9245861,
+        8586289,
+        7994649,
+        7302428,
+        6678741,
+        6246554,
+        5072460,
+        3001934,
+        2555191,
+        2046658,
+        1631127,
+        1178749,
+        780006,
+        561908,
+        392676,
+        231510,
+        108197,
+        37000,
+        37000,
+        9806,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual": {
+        "cut_count": 36,
+        "nonzero_auxiliary": 15,
+        "nonzero_cuts": [
+          {
+            "mask": 127,
+            "weight": 107834151,
+            "rank_star": 51126982,
+            "min_W": 56103000,
+            "maximizing_reference": [
+              4295057,
+              9245861,
+              8586289,
+              7994649,
+              7302428,
+              6678741,
+              6246554,
+              5072460,
+              3001934,
+              2555191,
+              2046658,
+              1631127,
+              1178749,
+              780006,
+              561908,
+              392676,
+              231510,
+              108197,
+              37000,
+              37000,
+              9806,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "mask": 16777200,
+            "weight": 107834151,
+            "rank_star": 58118172,
+            "min_W": 36632000,
+            "maximizing_reference": [
+              4295057,
+              2937372,
+              1831720,
+              703350,
+              108130,
+              8348455,
+              7936886,
+              7316305,
+              6774282,
+              5425621,
+              4977898,
+              4458531,
+              3337934,
+              2483531,
+              1970148,
+              1562256,
+              1322512,
+              829464,
+              537914,
+              468435,
+              257000,
+              37000,
+              37000,
+              37000,
+              0
+            ]
+          }
+        ],
+        "eta_coefficient": 7015000,
+        "constant": 437664311980680,
+        "box_min_including_constant": 229229632663911,
+        "numerator": 229229632663911,
+        "denominator": 10000000000000000,
+        "strict_margin_50num_minus_den": 1461481633195550,
+        "direct_two_cut_numerator": 2125761,
+        "direct_two_cut_denominator": 92735000,
+        "direct_two_cut_fraction": "2125761/92735000",
+        "direct_margin_50num_minus_den": 13553050
+      },
+      "zero_bits": false
+    },
+    "B111": {
+      "T": 24,
+      "n": 100,
+      "p0": 13198309,
+      "original": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1095263,
+          "W_complement": 349778792,
+          "rank_star": 1095263,
+          "rank_fixed": 1095263000000,
+          "signed_gap": -1095263000000
+        }
+      },
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1095263,
+          "W_complement": 349778792,
+          "rank_star": 1095263,
+          "rank_fixed": 1095263000000,
+          "signed_gap": -1095263000000
+        }
+      },
+      "witness_is_original": true,
+      "zero_bits": true
+    },
+    "B117": {
+      "T": 24,
+      "n": 100,
+      "p0": 8900722,
+      "original": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1294799,
+          "W_complement": 366884861,
+          "rank_star": 1294799,
+          "rank_fixed": 1294799000000,
+          "signed_gap": -1294799000000
+        }
+      },
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1294799,
+          "W_complement": 366884861,
+          "rank_star": 1294799,
+          "rank_fixed": 1294799000000,
+          "signed_gap": -1294799000000
+        }
+      },
+      "witness_is_original": true,
+      "zero_bits": true
+    },
+    "B118": {
+      "T": 24,
+      "n": 100,
+      "p0": 12709844,
+      "original": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1262056,
+          "W_complement": 309399980,
+          "rank_star": 1262056,
+          "rank_fixed": 1262056000000,
+          "signed_gap": -1262056000000
+        }
+      },
+      "witness": {
+        "positive": 0,
+        "zero": 2,
+        "negative": 16777214,
+        "ties": 2,
+        "all_subsets": 16777216,
+        "passes": true,
+        "proper_maximum": {
+          "mask": 8388608,
+          "selected": [
+            24
+          ],
+          "W": 1262056,
+          "W_complement": 309399980,
+          "rank_star": 1262056,
+          "rank_fixed": 1262056000000,
+          "signed_gap": -1262056000000
+        }
+      },
+      "witness_is_original": true,
+      "zero_bits": true
+    }
+  },
+  "sha256_relative_to_replication": {
+    "certification/independent_zero/verify_zero.py": "5d7294adaaf7bd6d5111a1628ecbc4ef92251b4865bc388ee5364036bbf5cb4b",
+    "certification/universal/A107.json": "af2726f4feab4cc244b2cd0676f00189b2c9c3a5d8fe0bcd2797e12467338b72",
+    "certification/universal/A112.json": "5041fcb2b1bf0a1c5c7450f9ffb498e0f7200b4941e2072976c1de2f706ef7d3",
+    "certification/universal/A114.json": "9486cabaa43fa6aa68e97e8edf8862e33eebca7d624a33d03403ef486636a761",
+    "certification/universal/A116.json": "7a14c246c304af53f914ebc4bb8a40714ea7d541b7c9f92e5096acbba61ae595",
+    "certification/universal/A117.json": "2db3f5abb41a01a9acdf1e55a5f9ce7070ce773db0b1fcd2ec1a88ee1ee8d562",
+    "certification/universal/B111.json": "17209953a5de3a19dd15ba3eebc28482983704d7cc7e778eb521a572a35c5c10",
+    "certification/universal/B117.json": "538dffcddb89bb2e32b2276ddec2c4cdaea2215745cda002d166ae8ef0c8ce74",
+    "certification/universal/B118.json": "172dfe26300f0cd775b4183f24c8003d07fde947457719724ed9e29bca4f471f",
+    "certification/universal/summary.json": "95bef21d5b7fb6f68a21c7b2d898552b6e4723945dd305c597ca3df7d8775079",
+    "experiments/menus/results/A107.npz": "682ca864ddf4acb1440bc886971fa9948d9da427a09fca39b03a40d8fdc2c7d7",
+    "experiments/menus/results/A112.npz": "2deb7b1b58496ce99ac6b2c4c906aaa7b2db902b67d197af3e308462045b8783",
+    "experiments/menus/results/A114.npz": "cf137aa3ae00e3dfc77793cfe385e9a0de2d86a802ecda2019ed090d6b543039",
+    "experiments/menus/results/A116.npz": "219e2b731bc76c301e2985a76cb03f660f55888f3e1d463b5009ec611e7f3139",
+    "experiments/menus/results/A117.npz": "39fa08b0498d1ec6bd3a4907734e27cab988a11a1f0776c4c36c479b4d1561d0",
+    "experiments/menus/results/B111.npz": "89a7c489387740abc2c967cf1c9fc691bc1cde5aa64de0d9b36d05a83ec44bdc",
+    "experiments/menus/results/B117.npz": "a25728383825a548d5ceab43800528e9ae9d09be3cd9d0335031337b4ff2c92d",
+    "experiments/menus/results/B118.npz": "bf12bf484dc5e0982db6717014bb8b56470b5a9ce07a68edfc245f4ec4d671ba",
+    "experiments/menus/results/certificates/A107.npz": "d85413099f06542ad79c5fc537c575f3fb8a5f44a26b62423015684709b18cbc",
+    "experiments/menus/results/certificates/A112.npz": "59aade9e429596a329c46be9c36280fc0d8f8abac358bc08dc499926a47bbea2",
+    "experiments/menus/results/certificates/A114.npz": "53ebbdd687afb6bd0572329f48941e4685ca438adab406d3abec2b4fdd2bcf8d",
+    "experiments/menus/results/certificates/A116.npz": "bd77f59f3ac4b11cd08840f49866ffd630c967172f90afe9a9f1798dbd2629ab",
+    "experiments/menus/results/certificates/A117.npz": "4760863766cdb2c3cd353f700fc5c9150553919a870cbafcabb035b356166fb2",
+    "experiments/menus/results/certificates/B111.npz": "ff3673fb5977aec6cef002ddc7f055940832b098e7de23cadd0ea048bf42ccbc",
+    "experiments/menus/results/certificates/B117.npz": "b93d6570abe10809049af4aefd8ec8ceef3dbb6452f063874fff056d61203689",
+    "experiments/menus/results/certificates/B118.npz": "724e9a1c9bf40f06f840be2d51352cdcb9aa3a8e9a9a7dc3ec89e365894426ed",
+    "experiments/menus/results/fleets.csv": "33bdda2462d8a2b7fc044e7318a1e74fac14cd1be87f566100a2fd40c2c4f432"
+  }
+}

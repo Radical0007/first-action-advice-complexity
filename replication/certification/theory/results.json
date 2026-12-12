@@ -1,0 +1,342 @@
+{
+  "seed": 4122026,
+  "python": "3.11.18",
+  "sha256": {
+    "check.py": "952f624e1b35f93e3591291ee2023c389516156656e61a9a2faebf9d07e7b15f"
+  },
+  "order_checks": {
+    "K": 7,
+    "ordered_pairs": 2401,
+    "subsets_per_pair": 8192,
+    "occupied_patterns_K3": 512,
+    "closed_sets_including_holes_K3": 4032,
+    "max_closed_sets_K3": 20
+  },
+  "s_checks": [
+    {
+      "cells": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "distinct_curves": 60079,
+      "priority_one_partial": 60079,
+      "not_covered_with_endpoints_only": 29091
+    },
+    {
+      "cells": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "distinct_curves": 21911,
+      "priority_one_partial": 21911,
+      "not_covered_with_endpoints_only": 3569
+    },
+    {
+      "cells": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "distinct_curves": 9881,
+      "priority_one_partial": 9881,
+      "not_covered_with_endpoints_only": 3141
+    }
+  ],
+  "lh_checks": {
+    "increase": 21980,
+    "active_prefix_checks": 72178,
+    "decrease": 6499,
+    "equality": 3990,
+    "boundary_overlap": 6123,
+    "worst_band_fraction": {
+      "increase": "50/51",
+      "drop_i1": "50/101",
+      "drop_i_ge2": "175/306"
+    },
+    "examples": {
+      "increase": [
+        50,
+        1,
+        [
+          1,
+          2,
+          4
+        ],
+        0,
+        "1",
+        1
+      ],
+      "drop_i1": [
+        50,
+        1,
+        [
+          1,
+          2,
+          4
+        ],
+        1,
+        "100/101",
+        1
+      ],
+      "drop_i_ge2": [
+        50,
+        2,
+        [
+          5,
+          1,
+          2
+        ],
+        7,
+        "350/51",
+        3
+      ]
+    },
+    "stress_i2_fraction": {
+      "9": "9/16",
+      "100": "100/121",
+      "10000": "10000/10201",
+      "1000000": "1000000/1002001"
+    }
+  },
+  "weight_checks": {
+    "total": 54540,
+    "zero_Q": 336,
+    "positive_Q_zero_key": 1874,
+    "cap_binds": 40812,
+    "greedy_top_up": 42686,
+    "integer_cases": 54300,
+    "finite_counts": [
+      {
+        "K": 2,
+        "keys": 49,
+        "upper_menu": 2646,
+        "bits": 12
+      },
+      {
+        "K": 3,
+        "keys": 785,
+        "upper_menu": 439600,
+        "bits": 19
+      },
+      {
+        "K": 4,
+        "keys": 14147,
+        "upper_menu": 64368850,
+        "bits": 26
+      },
+      {
+        "K": 5,
+        "keys": 271693,
+        "upper_menu": 8626796136,
+        "bits": 34
+      },
+      {
+        "K": 10,
+        "keys": 1079831220374,
+        "upper_menu": 199704802248370162744,
+        "bits": 68
+      },
+      {
+        "K": 20,
+        "keys": 34015673997250072821354983,
+        "upper_menu": 37516229630535247768091983012856440590060,
+        "bits": 135
+      },
+      {
+        "K": 25,
+        "keys": 215941341455191506506401166855467,
+        "upper_menu": 426547233656122618187727387880125332388919913015184,
+        "bits": 169
+      },
+      {
+        "K": 50,
+        "keys": 3395749622006672975198430399618200575397255330446079773746112269506,
+        "upper_menu": 42825560739788181436280896192946821084032390519398972568139796433404900276311606983294427329999475536,
+        "bits": 335
+      },
+      {
+        "K": 100,
+        "keys": 1678686320046913541712649447038498610732462203449789846632034853683280879926656001216108325281954714612916427749278460104040999377523657,
+        "upper_menu": 152002704856320887886849319227047764918576707418924499791773760253801375335264814413250868401937353591880928956029890592962610824696281093904483710472456280753479186458165998505950830511144695195107240,
+        "bits": 665
+      }
+    ]
+  },
+  "integration": {
+    "split_evs": 3943,
+    "all_four_free_classes": 283,
+    "comparable_transfers": 1636,
+    "partial_box": 362,
+    "budget_H": 351,
+    "hit_class_boundary": 262,
+    "protected_decreases": 25,
+    "exact_priority_group_flows": 1932,
+    "banded_fleet_flows": 400,
+    "partial_pair_eliminations": 197,
+    "budget_L": 49,
+    "budget_diagnostics": {
+      "total": 400,
+      "zero_Q": 7,
+      "positive_Q_zero_key": 1,
+      "cap_binds": 319,
+      "greedy_top_up": 320
+    },
+    "K_values": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "trials_per_K": 100
+  },
+  "lower": {
+    "two_EV_threshold": "1/4",
+    "staircase": [
+      {
+        "k": 4,
+        "eps": "1/8",
+        "plans": 6,
+        "pairs": 15,
+        "guaranteed_disjoint": 0,
+        "observed_disjoint": 1,
+        "observed_overlap": 14
+      },
+      {
+        "k": 6,
+        "eps": "1/50",
+        "plans": 20,
+        "pairs": 190,
+        "guaranteed_disjoint": 190,
+        "observed_disjoint": 190,
+        "observed_overlap": 0
+      },
+      {
+        "k": 8,
+        "eps": "1/50",
+        "plans": 70,
+        "pairs": 2415,
+        "guaranteed_disjoint": 1855,
+        "observed_disjoint": 2215,
+        "observed_overlap": 200
+      },
+      {
+        "k": 8,
+        "eps": "1/16",
+        "plans": 70,
+        "pairs": 2415,
+        "guaranteed_disjoint": 0,
+        "observed_disjoint": 15,
+        "observed_overlap": 2400
+      }
+    ]
+  },
+  "status": "passed"
+}
