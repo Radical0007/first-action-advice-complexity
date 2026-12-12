@@ -49,7 +49,3 @@ For the integer checks and workday analysis alone, install NumPy 1.26.3 and run 
 The synthetic experiment is self-contained. The workday audit starts from aggregate half-hour results. To reconstruct the dispatch decisions from the underlying sessions, follow the [data guide](data_provenance/DATA_PROVENANCE.md) and [replay instructions](replication/README.md#workday-replay). Session records and credentials stay with the data user.
 
 The [BibTeX entry](CITATION.bib) identifies the manuscript. The [MIT license](LICENSE) covers the authors’ code and documentation. ACN-Data and the OPSD and ENTSO-E series retain their own terms.
-
-## Earlier benchmarks
-
-The [earlier index](ARCHIVE.md) maps the initial technical report to its own results and terminology. The [archived technical report](docs/EXTENDED_TECHNICAL_REPORT.pdf) introduced the exact tracking problem and a first upper bound at positive tolerance. The present study establishes the matching dependence on tolerance and certifies minimum menu sizes over continuous sets of plans. Use `python -B verify_all.py` only for the earlier benchmark suite.
