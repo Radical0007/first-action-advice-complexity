@@ -109,6 +109,10 @@ def run(args, root):
             cert / "continuum/cover.csv",
             ["fleet", "training_min", "rounded_original_covers_all", "universal_min", "bits"],
         )
+    go(c + "theory/horizon.py")
+    go(c + "exact_tracking.py", "--output", str(cert / "exact_tracking.csv"))
+    if digest(cert / "exact_tracking.csv") != digest(ref / "exact_tracking.csv"):
+        raise ValueError("Exact-tracking lower bounds differ from the archive.")
     go(c + "independent_zero/verify_zero.py")
     zero = cert / "independent_zero/results.json"
     receipt = read(cert / "independent_pairs/singleton_receipts.json")
@@ -137,6 +141,7 @@ def run(args, root):
         outputs = [
             "experiments/replay/table.csv",
             "certification/conflicts.csv",
+            "certification/exact_tracking.csv",
             "certification/independent_pairs/results.json",
             "certification/independent_zero/results.json",
         ]

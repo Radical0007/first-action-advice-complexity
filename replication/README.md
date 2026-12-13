@@ -4,7 +4,7 @@ Run the commands below from the repository root. The tested environment used Pyt
 
 | Command | Scope |
 | --- | --- |
-| `python -B replication/verify.py --proof-only` | NumPy and the standard library. Checks the two-EV example, the continuous coverage certificates and the replay aggregates. |
+| `python -B replication/verify.py --proof-only` | NumPy and the standard library. Checks the two-EV example, the exact-tracking bounds, the continuous coverage certificates and the replay aggregates. |
 | `python -B replication/verify.py --output runs/audit` | Also tests the finite samples, checks the paired bootstrap and small theoretical instances, and regenerates the empirical figures. |
 | `python -B replication/verify.py --rebuild --workers 4 --output runs/rebuilt` | Starts without any stored synthetic inputs, fitted menus or covering allocations in the temporary results folders. Regenerates them and runs the checks above. The repair constraints and slot orders in the construction code specify how to recover the final witnesses. |
 
@@ -22,9 +22,20 @@ The main figures appear in `certification/figures/choices.pdf` and `certificatio
 
 The arrays in [results](experiments/menus/results) have one file per state. In each NPZ, `c`, `d`, `ends` and `p0` give the state. The integer `train` and `test` arrays include slot 0 and use 10,000 ticks per unit. `single` and `menu` store fitted powers in physical units. Row 0 of `test_errors` is the single minimax baseline. Remaining rows correspond to menu entries. The integer arrays under `results/certificates` use 10 billion ticks per unit. [The threshold audit](experiments/menus/certify.py) checks 50,400 decisions across the 18,000 test plans.
 
-On A105 the initial pair served 46 training plans and 439 test plans. Reassigning by symmetric cross-scores gave a separate pair that served all 50 training plans. All validation counts retain the original pair. The descriptive interval in Section VI-B resamples 20 whole fleets within each family with replacement, preserving paired outcomes over 20,000 draws with seed 20261212.
+On A105 the initial pair served 46 training plans and 439 test plans. Reassigning by symmetric cross-scores gave a separate pair that served all 50 training plans. All validation counts retain the original pair. The descriptive interval in Section VII-B resamples 20 whole fleets within each family with replacement, preserving paired outcomes over 20,000 draws with seed 20261212.
 
-## Checking all feasible plans
+## Comparing exact tracking with 2% on the same fleet
+
+Run `python -B replication/certification/exact_tracking.py` for this check alone. It reads the fleet inputs and their initial requests in [the released arrays](experiments/menus/results), validates every forced vector and compares the results with [the per-fleet table](certification/exact_tracking.csv). The first message is a fixed-length index.
+
+* `p0_ticks` uses units of 0.0001. Ratings, demands and initial requests are restored to the integer grid of the generator before any comparison. Equal endpoints are feasible. Reading the binary representation of a stored float as an exact rational can change a boundary decision.
+* For each cutoff `s` before the last departure, consider subsets `J` of slots 1 through `s`. Fill each EV greedily in the order `J`, slot zero, slots after `s`, then the rest. Interchange slot zero and the block after `s` for a second schedule. When their initial totals bracket the requested total, a convex combination meets the request. Both schedules attain the maximum energy on `J` and also on its union with slot zero and the block after `s`. Any exact realization must attain these two maxima for each EV. For an EV leaving by `s`, subtracting its two maxima fixes its initial power.
+* The script counts distinct forced vectors for each cutoff. It uses the largest count on each fleet separately, selecting the earliest cutoff in a tie. It never adds counts across cutoffs. Call that count `incompatible_plans`. The column `exact_bit_lower_bound` is the ceiling of its base-two logarithm. It is a lower bound, and the true optimum might be larger.
+* `entries_at_2pct` and `bits_at_2pct` are certified **minima** over the entire feasible plan set, read from [the coverage table](certification/continuum/cover.csv). Run `replication/verify.py --proof-only` for the underlying certificates. Sample coverage plays no part in these two columns.
+
+The earlier release [tsg-v1.0](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.0) contains the same 40 input arrays and the same 2% certificates. This release adds the paired check and [finite tests of the horizon proof](certification/theory/horizon.py).
+
+## Checking all feasible plans at 2%
 
 [The coverage table](certification/continuum/cover.csv) distinguishes `training_min`, `rounded_original_covers_all` and `universal_min`. The first is the minimum for the 50 training plans. The second tests the frozen fitted menu after restoring its sum on the integer grid. The last allows the entries to change to cover all plans.
 
