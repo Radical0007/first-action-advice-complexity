@@ -82,7 +82,7 @@ The [sensitivity results](experiments/replay/slack.csv) add two more zero-index 
 
 For each date and scenario, at least one of the three plans allowed LLF to meet the online target. LLF met the target on all three on 13 of 20 days with measured demand, 10 with high demand and 9 with lower port ratings. These counts compare the three computed plans in hindsight. They do not quantify coverage of all minimizers.
 
-Run the following in the root of the `tsg-v1.2` download or the current repository. The [daily table](experiments/replay/reference_days.csv) records percentages. The minimum tests success on at least one plan, the maximum on all three.
+Run the following in the root of the `tsg-v1.3` download or the current repository. The [daily table](experiments/replay/reference_days.csv) records percentages. The minimum tests success on at least one plan, the maximum on all three.
 
 ```python
 import csv
@@ -113,7 +113,7 @@ The plans can have different first requests. To repeat the comparison after fixi
 
 The three scenarios and three plan choices reuse the same 20 dates. To compare controllers, hold the date, scenario and plan fixed. Of these 180 replays, LLF met the 2% online target in 145. Both three-bit controllers passed those 145. A4C passed 13 more and the portfolio 17 more. Against LLF* each missed two replays that LLF* passed. The sets of two differ between controllers.
 
-Use this check in the root of the `tsg-v1.2` download or the current repository. It joins the full-day results by key before comparing pass sets. The [loss events](experiments/replay/losses.csv) address a separate question about changing just one decision from an LLF state.
+Use this check in the root of the `tsg-v1.3` download or the current repository. It joins the full-day results by key before comparing pass sets. The [loss events](experiments/replay/losses.csv) address a separate question about changing just one decision from an LLF state.
 
 ```python
 import csv
@@ -203,6 +203,26 @@ Both rules tracked Ramp identically before t. Given that prefix, the observed po
 If there is no distinguishing information through t, the last EV owes the same amount under both extreme plans. It can receive at most 3.328 kWh more in u in one plan than the other. The plans differ by 4.074370 kWh in S. At 2% the combined allowance over S is only 0.251745 kWh. This proves necessity even if the common prefix allocations are allowed to differ from those used in the example. The joint LP independently gives a minimum tolerance of 5.92958% when those allocations must coincide through t and zero when they must coincide only through 17:30. With the site denominator, LLF can shift any deficit in u to later slots. That deficit is at most 0.746371 kWh against 3.46112 kWh per slot.
 
 The example was identified by examining the replays. The argument establishes a lower bound for this family. Its prevalence in other fleets is unknown. The tests additionally construct both extreme splits of the last two active slots for each of 103 energy values, including the two overlap endpoints. The interval proof covers the continuum between tests.
+
+### Exact checks for the opening and evening examples
+
+At the September 9 opening, [an independent enumeration](experiments/replay/all_subsets.py) evaluates both inequalities for every one of the 134,217,728 subsets per entry. It batches masks by the number of selected early slots and uses exact integer comparisons throughout. It compares every failed set and its excess with the original search. The 128 and 2,414 failed sets give 308,992 joint tests.
+
+For September 30, [the rational calculation](experiments/replay/evening_exact.py) explains why the two endpoints in Fig. 3 are exact despite the rounded labels. Let D(J) be the maximum energy in a set of slots. A vehicle contributes the smaller of its demand and the sum of its energy limits on J. In the notation of Section VII-E let V and R be the values of D from 17:30 and 18:00 onward, respectively. Let L be its value on the two slots starting at 18:00 and 18:30.
+
+1. Every plan falls short of the signal in total by at least the signal energy from 17:30 onward minus V. Here total shortfall means the sum of all positive shortfalls. Daily demand equals the signal integral, so the minimum possible total absolute deviation is at least twice that amount. The reconstructed plan attains the bound. Every primary minimizer must deliver V from 17:30 onward.
+2. It follows that at least z = V − R must be delivered in the 17:30 slot. If adjacent slot energies differ by at most m, the next two must sum to at least 2z − 3m, while their sum cannot exceed L. Ramp attains m = (2z − L)/3. The corresponding power step in kW is twice m in kWh.
+3. The 18:00 suffix attains R. Each EV must therefore still need exactly its own contribution to R, whatever the individual allocations before 18:00. At 18:00 the portfolio charges the last EV at its limit. LLF charges every other EV at its limit. These two choices realize both extremes of the residual demand of the last EV. The two intervals in Fig. 3 have strictly positive overlap. The online obstruction exceeds the combined allowance by about 0.495 kWh.
+
+The [aggregate certificate](experiments/replay/evening_exact.json) contains exact fractions. Without session data, the default check verifies these identities and their agreement with the original replay. With the processed inputs, the calculation represents the stored binary inputs exactly and normalizes the signal in rational arithmetic. It takes the active constraints identified by HiGHS, solves that linear system over the rationals, and checks the full primal schedule, both lower bounds, the LLF allocation, the recorded portfolio choice and both endpoint continuations. Floating-point tolerances identify the solver output and compare it with the reconstructed plan. The feasibility and optimality checks themselves use fractions.
+
+Run from the repository root. Only the last two commands require the processed inputs described below.
+
+```sh
+python -B replication/experiments/replay/evening_exact.py
+python -B replication/experiments/replay/evening_exact.py --source PATH
+python -B replication/experiments/replay/all_subsets.py --source PATH
+```
 
 ### Reproduction from processed data
 

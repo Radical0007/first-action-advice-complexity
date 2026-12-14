@@ -51,6 +51,26 @@ def comparison(days):
     return lines
 
 
+def check_paired_replays(days):
+    """Use the same dates to compare plans, then hold plans fixed across controllers."""
+    passes = {
+        k: {t for t, row in days.items() if float(row[k + "_online_pct"]) <= 2}
+        for k in RULES
+    }
+    llf, star = passes["llf"], passes["prorated"]
+    assert len(llf) == 145 and len(star) == 149
+    for reg, all_three in zip(REGIMES, (13, 10, 9)):
+        sets = [{i for i in range(1, 21) if (reg, p, i) in llf} for p in PLANS]
+        assert len(set.union(*sets)) == 20
+        assert len(set.intersection(*sets)) == all_three
+    for label, extra in [("a4c", 13), ("portfolio", 17)]:
+        ok = passes[label]
+        assert llf <= ok and len(ok - llf) == extra
+        assert len(star - ok) == 2
+        assert len(ok - star) == extra - 2
+    print("Verified paired online results for all 180 replays.")
+
+
 def verify(folder):
     opening_slots = [
         r for r in load(HERE / "slots.csv") if r["regime"] == REGIMES[0] and r["slot"] == "0"
@@ -77,6 +97,7 @@ def verify(folder):
         assert sum(float(v[rule + "_online_pct"]) > 2.00000001 for v in variants) == misses
         base = [r for r in variants if key(r)[:2] == (REGIMES[0], PLANS[0])]
         assert sum(float(v[rule + "_cover_pct"]) <= 2 for v in base) == openings
+    check_paired_replays(days)
     table = comparison(days)
     for item in table:
         for rule in RULES:

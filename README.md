@@ -1,6 +1,6 @@
 # How Much Future Information Does an EV Fleet Need for Its First Dispatch?
 
-**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.2](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.2) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.2.zip)
+**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.3](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.3) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.3.zip)
 
 Two vehicles can share one unit of power now. Depending on the future requests, the only feasible split can be 1–0, 0–1 or ½–½. The [worked example](certificates/example1/example1_certificate.json) gives the three plans.
 
@@ -61,10 +61,10 @@ For the integer checks and workday analysis alone, install NumPy 1.26.3 and run 
 | Fig. 2(a) | Three plans on fleet A106 and the cuts that force three choices | [Plans and masks](replication/certification/continuum/three_plans.json) · [Arithmetic](replication/certification/conflicts.py) |
 | Fig. 2(b) and Section VII-B | Comparing a fixed member with selection by plan | [Counts by fleet](replication/certification/selection.csv) · [Selection and plots](replication/certification/selection.py) |
 | Section VII-B | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
-| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
+| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [All subsets](replication/experiments/replay/all_subsets.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
 | Table II | Same dates and controllers, three choices of reference | [Nine rows](replication/experiments/replay/table_ii.csv) · [Daily errors](replication/experiments/replay/reference_days.csv) · [Prorated LLF and other controls](replication/experiments/replay/slack.csv) |
 | Section VII-D | Repeated dispatch and the first irreversible loss of feasibility | [Events](replication/experiments/replay/losses.csv) · [Continuation tests](replication/experiments/replay/continuation.py) · [Aggregate audit](replication/experiments/replay/check_openings.py) |
-| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Verification](replication/experiments/replay/evening.py) |
+| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Replay](replication/experiments/replay/evening.py) · [Rational check](replication/experiments/replay/evening_exact.py) |
 
 ## Data and attribution
 
