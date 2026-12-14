@@ -32,7 +32,9 @@ At the 07:00 requests of the base plans on 20 days with measured demands, the LL
 
 On every date in each scenario, at least one of the three plans let LLF meet the 2% online target. On how many dates did LLF meet it for all three? The [paired comparison](replication/README.md#comparing-three-plans-on-the-same-date) gives 13, 10 and 9 days for measured demand, high demand and reduced ratings, respectively.
 
-In these replays the depot knew all sessions overlapping the current half hour. Only the aggregator knew later arrivals and requests. LLF missed the online target in 35 of 180 replays on the same 20 dates. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
+In these replays the depot knew all sessions overlapping the current half hour. Only the aggregator knew later arrivals and requests. Of the 180 replays, LLF met the online target in 145. A4C and the portfolio passed all 145 and added 13 and 17, respectively. Each missed two replays where LLF* succeeded. The [controller comparison](replication/README.md#comparing-controllers-on-the-same-plan) pairs each result with the same date, scenario and plan.
+
+LLF missed the online target in 35 replays. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
 
 ## Verify the experiments
 

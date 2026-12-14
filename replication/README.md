@@ -109,6 +109,51 @@ for scenario in ("Nominal", "Stress-2.5x", "Stress-Derate50"):
 
 The plans can have different first requests. To repeat the comparison after fixing the Base opening power, use [opening.csv](experiments/replay/opening.csv) and `fixed_online_pct` in place of `reference_days.csv` and `llf_online_pct`. The counts for at least one plan become 20, 20 and 19. The counts for all three become 12, 10 and 10.
 
+### Comparing controllers on the same plan
+
+The three scenarios and three plan choices reuse the same 20 dates. To compare controllers, hold the date, scenario and plan fixed. Of these 180 replays, LLF met the 2% online target in 145. Both three-bit controllers passed those 145. A4C passed 13 more and the portfolio 17 more. Against LLF* each missed two replays that LLF* passed. The sets of two differ between controllers.
+
+Use this check in the root of the `tsg-v1.2` download or the current repository. It joins the full-day results by key before comparing pass sets. The [loss events](experiments/replay/losses.csv) address a separate question about changing just one decision from an LLF state.
+
+```python
+import csv
+from decimal import Decimal
+from pathlib import Path
+
+root = Path("replication/experiments/replay")
+
+def read_results(name):
+    results = {}
+    with (root / name).open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            key = (row["regime"], int(row["day"]), row["reference"])
+            assert key not in results
+            results[key] = row
+    return results
+
+def passing(rows, method):
+    field = method + "_online_pct"
+    return {key for key, row in rows.items() if Decimal(row[field]) <= 2}
+
+days = read_results("reference_days.csv")
+slack = read_results("slack.csv")
+assert len(days) == 180 and days.keys() == slack.keys()
+llf = passing(days, "llf")
+prorated = passing(slack, "prorated")
+assert (len(llf), len(prorated)) == (145, 149)
+for method in ("a4c", "portfolio"):
+    ok = passing(days, method)
+    print(method, len(ok & llf), len(ok - llf), len(llf - ok),
+          len(ok - prorated), len(prorated - ok))
+```
+
+| Controller | Passed with LLF | Additional vs. LLF | Lost vs. LLF | Additional vs. LLF* | Lost vs. LLF* |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A4C | 145 | 13 | 0 | 11 | 2 |
+| Portfolio | 145 | 17 | 0 | 15 | 2 |
+
+Passing a threshold and reducing the mean peak error can give different rankings. With the Base plan under either stress, A4C passed the online target on two more dates than LLF but had a higher mean daily peak error. See [Table II](experiments/replay/table_ii.csv).
+
 ### All plans with the same opening request
 
 [The opening test](experiments/replay/coverage.csv) uses measured demands and base requests, one per date. The other rows in that file repeat the test at the initial power of each alternative reference. Fix all session windows, energy demands and limits for this calculation. The alternatives to be covered include **every physical aggregate plan** at that opening power, regardless of fit to the external signal. [The calculation](experiments/replay/opening.py) uses kWh in each half hour. Values in kW are twice the corresponding slot energies.
