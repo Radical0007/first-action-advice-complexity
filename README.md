@@ -1,6 +1,6 @@
 # How Much Future Information Does an EV Fleet Need for Its First Dispatch?
 
-**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.1](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.1) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.1.zip)
+**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.2](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.2) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.2.zip)
 
 Two vehicles can share one unit of power now. Depending on the future requests, the only feasible split can be 1–0, 0–1 or ½–½. The [worked example](certificates/example1/example1_certificate.json) gives the three plans.
 
@@ -10,7 +10,7 @@ Two worst-case rates describe exact tracking. The first tends to 1.585 bits per 
 
 ## The same 40 fleets at two tolerances
 
-Each synthetic fleet has 100 EVs, one initial request and up to 24 future slots. Exact tracking requires **at least six bits on each fleet**. At 2% tolerance, **one bit suffices on 39 fleets**. On A106, exact tracking requires at least 14 bits and the minimum at 2% is two bits. The [paired results](replication/certification/exact_tracking.csv) distinguish lower bounds from certified minima.
+Each synthetic fleet has 100 EVs, one initial request and up to 24 future slots. Exact tracking requires **at least six bits on each fleet**. At 2% tolerance, **39 fleets need at most one bit**. On A106, exact tracking requires at least 14 bits and the minimum at 2% is two bits. The [paired results](replication/certification/exact_tracking.csv) distinguish lower bounds from certified minima.
 
 ## Three questions at 2% tolerance
 
@@ -21,6 +21,16 @@ Each synthetic fleet has 100 EVs, one initial request and up to 24 future slots.
 | Does passing all 450 held-out tests imply universal coverage? | 33 fitted menus passed every test. Only 27 of those covered every feasible plan. | [Exact checks](replication/certification/independent_pairs/results.json) |
 
 The [replication guide](replication/README.md) explains how to read the arrays, reconstruct the witnesses, and repeat the workplace replays.
+
+## A workplace example
+
+Two plans for the same day have identical power requests through 18:00. Both minimize total deviation from the external signal. Only one vehicle remains after 19:00. The two plans ask it to draw 1.60 and 5.68 kWh from then on. Its charger can supply only 3.33 kWh between 18:30 and 19:00.
+
+At 2% of the online capacity a message must distinguish these futures by 18:00. [Two possible allocations](replication/README.md#a-bit-before-the-requests-diverge) suffice to cover every feasible plan sharing this prefix, even for exact tracking. The same example needs no message at 2% of the installed site capacity.
+
+At the 07:00 requests of the base plans on 20 days with measured demands, the LLF first allocation allowed exact continuation of every selected plan. With a 2% online band it covered all physically feasible alternatives at that first power on five days. A single optimized allocation covered them on 19 days. The remaining day required exactly one bit. Restricting alternatives to plans with minimum total deviation made a single allocation sufficient on that date. This comparison holds all session windows and demands fixed.
+
+For the separate full-day test, only the aggregator knew future arrivals. LLF missed the online target in 35 of 180 replays on the same 20 dates. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
 
 ## Verify the experiments
 
@@ -46,8 +56,11 @@ For the integer checks and workday analysis alone, install NumPy 1.26.3 and run 
 | Section VII-A and Appendix E | Minimum size at 2% over the continuous plan set on each fleet | [40 results](replication/certification/continuum/cover.csv) · [37 conflicts](replication/certification/conflicts.csv) |
 | Fig. 2(a) | Three plans on fleet A106 and the cuts that force three choices | [Plans and masks](replication/certification/continuum/three_plans.json) · [Arithmetic](replication/certification/conflicts.py) |
 | Fig. 2(b) and Section VII-B | Comparing a fixed member with selection by plan | [Counts by fleet](replication/certification/selection.csv) · [Selection and plots](replication/certification/selection.py) |
-| Section VII-C | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
-| Table II and Fig. 3 | Nominal demand, increased demand and derated ports on 20 paired dates | [Table](replication/experiments/replay/table.csv) · [Aggregate dispatch](replication/experiments/replay/slots.csv) · [Replay](replication/experiments/replay/replay.py) |
+| Section VII-B | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
+| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
+| Table II | Same dates and controllers, three choices of reference | [Nine rows](replication/experiments/replay/table_ii.csv) · [Daily errors](replication/experiments/replay/reference_days.csv) · [Prorated LLF and other controls](replication/experiments/replay/slack.csv) |
+| Section VII-D | Repeated dispatch and the first irreversible loss of feasibility | [Events](replication/experiments/replay/losses.csv) · [Continuation tests](replication/experiments/replay/continuation.py) · [Aggregate audit](replication/experiments/replay/check_openings.py) |
+| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Verification](replication/experiments/replay/evening.py) |
 
 ## Data and attribution
 

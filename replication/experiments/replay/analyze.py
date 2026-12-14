@@ -1,4 +1,4 @@
-"""Recompute Table II, the switch analysis and the numerical workday examples."""
+"""Recompute the Base rows, the switch analysis and the numerical workday examples."""
 
 from pathlib import Path
 from collections import defaultdict

@@ -1,0 +1,302 @@
+{
+  "published": {
+    "Nominal": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.2600890881983432,
+          "mean_online_pct": 2.541406358809133,
+          "site_days": 19,
+          "online_days": 17
+        },
+        "first": {
+          "mean_site_pct": 0.013594514564711693,
+          "mean_online_pct": 0.09988590652839882,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "a4c": {
+          "mean_site_pct": 0.013594514564710464,
+          "mean_online_pct": 0.4938564656295024,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "portfolio": {
+          "mean_site_pct": 3.058861513852596e-14,
+          "mean_online_pct": 8.496782683177898e-13,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 94.77313152240231
+    },
+    "Stress-2.5x": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 2.327923334752826,
+          "mean_online_pct": 9.514348306901098,
+          "site_days": 11,
+          "online_days": 11
+        },
+        "first": {
+          "mean_site_pct": 2.1856109420232492,
+          "mean_online_pct": 9.91747101578742,
+          "site_days": 13,
+          "online_days": 12
+        },
+        "a4c": {
+          "mean_site_pct": 1.5638118107583625,
+          "mean_online_pct": 10.986954420966688,
+          "site_days": 14,
+          "online_days": 13
+        },
+        "portfolio": {
+          "mean_site_pct": 1.12337820784788,
+          "mean_online_pct": 7.991230058211359,
+          "site_days": 17,
+          "online_days": 13
+        }
+      },
+      "a4c_site_reduction_pct": 32.823740910505336
+    },
+    "Stress-Derate50": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 2.0648151005284285,
+          "mean_online_pct": 9.247293597648119,
+          "site_days": 12,
+          "online_days": 10
+        },
+        "first": {
+          "mean_site_pct": 1.8420086868341303,
+          "mean_online_pct": 12.839723022954459,
+          "site_days": 14,
+          "online_days": 11
+        },
+        "a4c": {
+          "mean_site_pct": 1.2650750186348223,
+          "mean_online_pct": 12.718110007440913,
+          "site_days": 15,
+          "online_days": 12
+        },
+        "portfolio": {
+          "mean_site_pct": 1.1460962156146541,
+          "mean_online_pct": 13.661123793630583,
+          "site_days": 16,
+          "online_days": 10
+        }
+      },
+      "a4c_site_reduction_pct": 38.73180129731405
+    }
+  },
+  "peak": {
+    "Nominal": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.07887363371140173,
+          "mean_online_pct": 1.356353783745139,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "first": {
+          "mean_site_pct": 0.01932986646534946,
+          "mean_online_pct": 0.33505101873298626,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "a4c": {
+          "mean_site_pct": 0.01932986646534946,
+          "mean_online_pct": 0.33505101873298626,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "portfolio": {
+          "mean_site_pct": 2.8240579664385746e-14,
+          "mean_online_pct": 7.5293913887466e-13,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 75.49261323996134,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 1.1368683772161603e-13,
+      "largest_residual_kwh": 1.4210854715202004e-14,
+      "biggest_power_change_kw": 174.99435448756975
+    },
+    "Stress-2.5x": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.42645860764233234,
+          "mean_online_pct": 1.4597834121110957,
+          "site_days": 18,
+          "online_days": 17
+        },
+        "first": {
+          "mean_site_pct": 0.02675394808423805,
+          "mean_online_pct": 0.3887254797679529,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "a4c": {
+          "mean_site_pct": 0.009501723228215781,
+          "mean_online_pct": 0.138056705082505,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "portfolio": {
+          "mean_site_pct": 3.2523499015577e-13,
+          "mean_online_pct": 1.996259235888218e-12,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 97.77194713438993,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 2.2737367544323206e-13,
+      "largest_residual_kwh": 1.4210854715202004e-14,
+      "biggest_power_change_kw": 230.7692926261699
+    },
+    "Stress-Derate50": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.4610801028835729,
+          "mean_online_pct": 2.5072650165376356,
+          "site_days": 18,
+          "online_days": 17
+        },
+        "first": {
+          "mean_site_pct": 0.07989583005045092,
+          "mean_online_pct": 1.1668721872683911,
+          "site_days": 20,
+          "online_days": 18
+        },
+        "a4c": {
+          "mean_site_pct": 0.05129326779904738,
+          "mean_online_pct": 0.7275548543620234,
+          "site_days": 20,
+          "online_days": 18
+        },
+        "portfolio": {
+          "mean_site_pct": 0.011870211726179546,
+          "mean_online_pct": 0.04367547355065152,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 88.87541069799765,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 1.1368683772161603e-13,
+      "largest_residual_kwh": 7.105427357601002e-15,
+      "biggest_power_change_kw": 117.13674853426537
+    }
+  },
+  "ramp": {
+    "Nominal": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.14453306584353096,
+          "mean_online_pct": 3.168683719264758,
+          "site_days": 20,
+          "online_days": 15
+        },
+        "first": {
+          "mean_site_pct": 0.04488064691535322,
+          "mean_online_pct": 0.9938864933337813,
+          "site_days": 20,
+          "online_days": 18
+        },
+        "a4c": {
+          "mean_site_pct": 0.03411186641334031,
+          "mean_online_pct": 0.9430548539797435,
+          "site_days": 20,
+          "online_days": 18
+        },
+        "portfolio": {
+          "mean_site_pct": 2.159422788512549e-14,
+          "mean_online_pct": 4.550673303452512e-13,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 76.3985727319524,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 1.7053025658242404e-13,
+      "largest_residual_kwh": 2.5701663020072374e-14,
+      "biggest_power_change_kw": 187.40521776434338
+    },
+    "Stress-2.5x": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.013276884040389111,
+          "mean_online_pct": 0.07656909095522377,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "first": {
+          "mean_site_pct": 0.006502284556078436,
+          "mean_online_pct": 0.03749931204385719,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "a4c": {
+          "mean_site_pct": 0.006502284556078436,
+          "mean_online_pct": 0.03749931204385719,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "portfolio": {
+          "mean_site_pct": 0.013276884040389111,
+          "mean_online_pct": 0.07656909095522377,
+          "site_days": 20,
+          "online_days": 20
+        }
+      },
+      "a4c_site_reduction_pct": 51.02552273336063,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 2.2737367544323206e-13,
+      "largest_residual_kwh": 6.88338275267597e-14,
+      "biggest_power_change_kw": 206.21944890615777
+    },
+    "Stress-Derate50": {
+      "days": 20,
+      "methods": {
+        "llf": {
+          "mean_site_pct": 0.04311964715643236,
+          "mean_online_pct": 0.28060185593302805,
+          "site_days": 20,
+          "online_days": 19
+        },
+        "first": {
+          "mean_site_pct": 0.01791514660592137,
+          "mean_online_pct": 0.12729430466843547,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "a4c": {
+          "mean_site_pct": 0.01791514660592137,
+          "mean_online_pct": 0.12729430466843547,
+          "site_days": 20,
+          "online_days": 20
+        },
+        "portfolio": {
+          "mean_site_pct": 0.027775528221833278,
+          "mean_online_pct": 0.1446094843934893,
+          "site_days": 20,
+          "online_days": 19
+        }
+      },
+      "a4c_site_reduction_pct": 58.45247401740651,
+      "changed_days": 20,
+      "largest_total_absolute_error_gap_kwh": 1.1368683772161603e-13,
+      "largest_residual_kwh": 6.461498003318411e-14,
+      "biggest_power_change_kw": 97.75220279853042
+    }
+  }
+}

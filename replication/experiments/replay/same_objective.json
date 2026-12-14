@@ -1,0 +1,10 @@
+{
+  "day": 4,
+  "reference": "published",
+  "opening_kw": 157.31490988833008,
+  "exceptional_cuts": 128,
+  "evening_from": 21,
+  "deficit_bound_kwh": 158.05449848079925,
+  "minimum_evening_kwh": 114.84459717533353,
+  "smallest_slack_kwh": 14.108543445644417
+}
