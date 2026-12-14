@@ -24,6 +24,8 @@ The [replication guide](replication/README.md) explains how to read the arrays, 
 
 ## Verify the experiments
 
+The [workday checks](replication/README.md#first-switch-late-charging-and-choice-of-reference) on this branch also cover the reference-plan comparison and the two final slots in Section VII-D. They use the controllers and Table II records in the fixed tsg-v1.1 release. The original tag is unchanged.
+
 Use Python 3.11. Run these commands in the repository root.
 
 ```sh
@@ -48,6 +50,7 @@ For the integer checks and workday analysis alone, install NumPy 1.26.3 and run 
 | Fig. 2(b) and Section VII-B | Comparing a fixed member with selection by plan | [Counts by fleet](replication/certification/selection.csv) · [Selection and plots](replication/certification/selection.py) |
 | Section VII-C | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
 | Table II and Fig. 3 | Nominal demand, increased demand and derated ports on 20 paired dates | [Table](replication/experiments/replay/table.csv) · [Aggregate dispatch](replication/experiments/replay/slots.csv) · [Replay](replication/experiments/replay/replay.py) |
+| Section VII-D | First switch, last two active slots and reference selection | [Reproduction guide](replication/README.md#first-switch-late-charging-and-choice-of-reference) · [Daily errors](replication/experiments/replay/reference_days.csv) · [Means and counts](replication/experiments/replay/reference_choice.json) |
 
 ## Data and attribution
 

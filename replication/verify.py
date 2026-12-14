@@ -130,6 +130,8 @@ def run(args, root):
     go(c + "conflicts.py")
     assert digest(cert / "conflicts.csv") == digest(ref / "conflicts.csv")
     go("experiments/replay/analyze.py")
+    go("experiments/replay/workday_checks.py", str(REPO))
+    go("experiments/replay/last_two_slots.py", str(REPO))
     if not args.proof_only:
         go(c + "selection.py")
         assert read(cert / "selection.json") == read(ref / "selection.json")

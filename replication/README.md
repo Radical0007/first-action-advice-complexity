@@ -61,3 +61,45 @@ python -B replication/experiments/replay/analyze.py --input runs/first_dispatch/
 ```
 
 The replay can also read an existing folder of 20 processed day files with `--source PATH`. Each day needs a matching `dynamicNN.npz` and `dynamicNN.json`. The default folder is `runs/exp6_real_trace/raw`. Each schedule starts from the same obligations. On the first difference between A4C and LLF evaluated on the A4C state, the first-switch policy takes the A4C action once. Subsequent LLF actions use its own residual demands. The replay checks the power boxes, clipped totals, departure feasibility and final energy deliveries. It writes only aggregate rows to the output CSV.
+
+## First switch, late charging and choice of reference
+
+The [daily error file](experiments/replay/reference_days.csv) reports peak errors for each of the 20 dates in all three scenarios and for three selections of the reference plan. Rows use day numbers 1–20 in chronological order. Only fleet-level statistics are included. The [means and counts](experiments/replay/reference_choice.json) also report numerical residuals.
+
+Run the following checks with Python 3.10 or later from this branch. They use only the standard library and aggregate results.
+
+```sh
+python -B replication/experiments/replay/workday_checks.py .
+python -B replication/experiments/replay/last_two_slots.py .
+```
+
+The first script checks the effect of retaining only the first nonzero index of each day. On September 6, LLF falls 8.76 kW short of the request. A4C has 14.63 kW more power available than LLF. The second script fixes all preceding A4C decisions. The last two active slots then have a fixed sum of powers. Sharing their signed imbalance in proportion to online capacity minimizes the larger absolute relative error, subject to the first slot's limits. This calculation permits a change in total power at that slot. Selecting a different A4C entry alone would leave the total unchanged.
+
+### Reference plans with equal total deviation
+
+Table II uses the feasible reference returned by HiGHS after minimizing total absolute deviation from the scaled signal (`published`). The other selections keep the same optimum, then minimize the maximum absolute deviation from the signal (`peak`) or the largest absolute change in reference power from one slot to the next (`ramp`). Each of the three solutions can still have ties. The comparisons below use the returned plans and the specified solver versions.
+
+| Selection | Scenario | Mean site peak, LLF / A4C (%) | Mean online peak, LLF / A4C (%) | LLF days within 2% of site rating |
+| --- | --- | --- | --- | --- |
+| Table II | High demand | 2.328 / 1.564 | 9.514 / 10.987 | 11 |
+| Table II | Derating | 2.065 / 1.265 | 9.247 / 12.718 | 12 |
+| Peak | High demand | 0.426 / 0.010 | 1.460 / 0.138 | 18 |
+| Peak | Derating | 0.461 / 0.051 | 2.507 / 0.728 | 18 |
+| Ramp | High demand | 0.013 / 0.007 | 0.077 / 0.037 | 20 |
+| Ramp | Derating | 0.043 / 0.018 | 0.281 / 0.127 | 20 |
+
+All columns ending in `_pct` are percentages. For each alternative, `l1_gap` is the absolute difference from the optimal total deviation in kWh, and `residual` is the largest violation of an EV energy constraint or an EV-slot bound in kWh. The three columns in kW give the largest absolute change from the original plan and the secondary objective before and after optimization. Inapplicable entries are empty. Errors are calculated before rounding. The method named `first` uses only the first switch.
+
+### Reconstructing the schedules
+
+Use the pinned Python 3.11 environment and the processed days from the preceding section. Replace PATH with your input directory and choose new output filenames.
+
+```sh
+python -B replication/experiments/replay/workday_checks.py . --source PATH
+python -B replication/experiments/replay/reference_choice.py . --source PATH --out means.json --daily peaks.csv
+python -B replication/experiments/replay/workday_checks.py . --daily peaks.csv --summary means.json
+```
+
+The first command attributes 5.86 kW of the September 6 gain to three EVs that could still charge under A4C and 8.76 kW to the remaining EVs. Add `--time` to measure a batch of five runs per scenario. Each run covers 550 active half-hours after a warm-up day and times A4C including scoring and feasibility checks. The reported range covers two batches in each stress scenario and excludes reference planning, file access and network delays. Timing depends on the host.
+
+The second command replays all three selections. It verifies all 1,680 rows of the original replay before reporting the alternatives. The third command recomputes the means and day counts and checks the comparisons used in Section VII-D.
