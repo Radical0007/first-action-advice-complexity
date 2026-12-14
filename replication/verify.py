@@ -133,6 +133,7 @@ def run(args, root):
     go("experiments/replay/workday_checks.py", str(REPO))
     go("experiments/replay/last_two_slots.py", str(REPO))
     go("experiments/replay/check_openings.py")
+    go("experiments/replay/evening_exact.py")
     if not args.proof_only:
         go(c + "selection.py")
         go("experiments/replay/opening_plot.py")
@@ -152,6 +153,7 @@ def run(args, root):
             "experiments/replay/opening.csv",
             "experiments/replay/losses.csv",
             "experiments/replay/evening.json",
+            "experiments/replay/evening_exact.json",
             "experiments/replay/same_objective.json",
             "experiments/replay/slack.csv",
             "certification/conflicts.csv",

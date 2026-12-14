@@ -1,6 +1,6 @@
 # How Much Future Information Does an EV Fleet Need for Its First Dispatch?
 
-**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.2](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.2) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.2.zip)
+**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.3](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.3) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.3.zip)
 
 Two vehicles can share one unit of power now. Depending on the future requests, the only feasible split can be 1–0, 0–1 or ½–½. The [worked example](certificates/example1/example1_certificate.json) gives the three plans.
 
@@ -30,7 +30,11 @@ At 2% of the online capacity a message must distinguish these futures by 18:00. 
 
 At the 07:00 requests of the base plans on 20 days with measured demands, the LLF first allocation allowed exact continuation of every selected plan. With a 2% online band it covered all physically feasible alternatives at that first power on five days. A single optimized allocation covered them on 19 days. The remaining day required exactly one bit. Restricting alternatives to plans with minimum total deviation made a single allocation sufficient on that date. This comparison holds all session windows and demands fixed.
 
-For the separate full-day test, only the aggregator knew future arrivals. LLF missed the online target in 35 of 180 replays on the same 20 dates. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
+On every date in each scenario, at least one of the three plans let LLF meet the 2% online target. On how many dates did LLF meet it for all three? The [paired comparison](replication/README.md#comparing-three-plans-on-the-same-date) gives 13, 10 and 9 days for measured demand, high demand and reduced ratings, respectively.
+
+In these replays the depot knew all sessions overlapping the current half hour. Only the aggregator knew later arrivals and requests. Of the 180 replays, LLF met the online target in 145. A4C and the portfolio passed all 145 and added 13 and 17, respectively. Each missed two replays where LLF* succeeded. The [controller comparison](replication/README.md#comparing-controllers-on-the-same-plan) pairs each result with the same date, scenario and plan.
+
+LLF missed the online target in 35 replays. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
 
 ## Verify the experiments
 
@@ -57,10 +61,10 @@ For the integer checks and workday analysis alone, install NumPy 1.26.3 and run 
 | Fig. 2(a) | Three plans on fleet A106 and the cuts that force three choices | [Plans and masks](replication/certification/continuum/three_plans.json) · [Arithmetic](replication/certification/conflicts.py) |
 | Fig. 2(b) and Section VII-B | Comparing a fixed member with selection by plan | [Counts by fleet](replication/certification/selection.csv) · [Selection and plots](replication/certification/selection.py) |
 | Section VII-B | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
-| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
+| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [All subsets](replication/experiments/replay/all_subsets.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
 | Table II | Same dates and controllers, three choices of reference | [Nine rows](replication/experiments/replay/table_ii.csv) · [Daily errors](replication/experiments/replay/reference_days.csv) · [Prorated LLF and other controls](replication/experiments/replay/slack.csv) |
 | Section VII-D | Repeated dispatch and the first irreversible loss of feasibility | [Events](replication/experiments/replay/losses.csv) · [Continuation tests](replication/experiments/replay/continuation.py) · [Aggregate audit](replication/experiments/replay/check_openings.py) |
-| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Verification](replication/experiments/replay/evening.py) |
+| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Replay](replication/experiments/replay/evening.py) · [Rational check](replication/experiments/replay/evening_exact.py) |
 
 ## Data and attribution
 

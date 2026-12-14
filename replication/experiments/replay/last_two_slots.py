@@ -1,6 +1,6 @@
 """Recompute the retrospective two-slot comparison using public aggregates.
 
-Python 3.10+, standard library only. From an extracted tsg-v1.2 tree, run
+Python 3.10+, standard library only. From an extracted tsg-v1.3 tree, run
     python last_two_slots.py replication/experiments/replay/slots.csv
 The first argument may instead be a zip containing the same CSV.
 No ACN records or other per-vehicle inputs are needed.
