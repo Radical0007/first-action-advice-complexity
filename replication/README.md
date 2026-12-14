@@ -78,6 +78,37 @@ Both LLF columns in Table II use no index. LLF ranks the current vehicles by the
 
 The [sensitivity results](experiments/replay/slack.csv) add two more zero-index controls alongside LLF*. Uniform gives each EV the same fraction of its margin. Level equalizes next-slot energy slack subject to each EV’s bounds. Over 180 replays LLF, LLF*, Level and Uniform exceed the online target in 35, 31, 32 and 180 cases. With Ramp under either stress, LLF* and Level meet both targets on all 20 dates. As a separate robustness test, the two columns beginning with `fixed_prorated_` reoptimize each secondary objective subject to the original Base first request. Under either stress, LLF* also meets both bands on all twenty dates with the Ramp solution in this restricted problem. At the measured-demand Base opening requests, LLF* and Level each cover all feasible alternatives at 2% on seven days. The [implementation](experiments/replay/slack.py) never uses a later request or another session's future arrival in making these assignments.
 
+### Comparing three plans on the same date
+
+For each date and scenario, at least one of the three plans allowed LLF to meet the online target. LLF met the target on all three on 13 of 20 days with measured demand, 10 with high demand and 9 with lower port ratings. These counts compare the three computed plans in hindsight. They do not quantify coverage of all minimizers.
+
+Run the following in the root of the `tsg-v1.2` download or the current repository. The [daily table](experiments/replay/reference_days.csv) records percentages. The minimum tests success on at least one plan, the maximum on all three.
+
+```python
+import csv
+from collections import defaultdict
+from pathlib import Path
+
+daily = defaultdict(dict)
+path = Path("replication/experiments/replay/reference_days.csv")
+with path.open(encoding="utf-8", newline="") as stream:
+    for row in csv.DictReader(stream):
+        key = (row["regime"], int(row["day"]))
+        plan = row["reference"]
+        assert plan not in daily[key]
+        daily[key][plan] = float(row["llf_online_pct"])
+
+assert len(daily) == 60
+for scenario in ("Nominal", "Stress-2.5x", "Stress-Derate50"):
+    groups = [daily[scenario, day] for day in range(1, 21)]
+    assert all(set(g) == {"published", "peak", "ramp"} for g in groups)
+    one = sum(min(g.values()) <= 2.0 for g in groups)
+    all_three = sum(max(g.values()) <= 2.0 for g in groups)
+    print(scenario, one, all_three)
+```
+
+The plans can have different first requests. To repeat the comparison after fixing the Base opening power, use [opening.csv](experiments/replay/opening.csv) and `fixed_online_pct` in place of `reference_days.csv` and `llf_online_pct`. The counts for at least one plan become 20, 20 and 19. The counts for all three become 12, 10 and 10.
+
 ### All plans with the same opening request
 
 [The opening test](experiments/replay/coverage.csv) uses measured demands and base requests, one per date. The other rows in that file repeat the test at the initial power of each alternative reference. Fix all session windows, energy demands and limits for this calculation. The alternatives to be covered include **every physical aggregate plan** at that opening power, regardless of fit to the external signal. [The calculation](experiments/replay/opening.py) uses kWh in each half hour. Values in kW are twice the corresponding slot energies.
