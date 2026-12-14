@@ -9,7 +9,7 @@ The same three controllers and first-switch comparison are used for every
 reference. Both secondary objectives keep the original minimum total
 absolute deviation from the scaled signal. Peak limits the largest single
 deviation and ramp limits the largest change between consecutive slots.
-This sensitivity analysis is separate from the fixed plans in Table II.
+The three selections enter Table II. Each comparison fixes one plan.
 No session data or identifiers are written.
 """
 from pathlib import Path

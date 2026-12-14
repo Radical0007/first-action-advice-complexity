@@ -1,4 +1,4 @@
-"""Verify the workplace example and the effects of the first switch (Sec. VII-D).
+"""Verify the workplace example and the first-switch diagnostic.
 
 Run from the repository root with Python 3.10 or newer:
     python -B replication/experiments/replay/workday_checks.py .

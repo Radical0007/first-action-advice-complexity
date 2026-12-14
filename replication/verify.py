@@ -132,8 +132,13 @@ def run(args, root):
     go("experiments/replay/analyze.py")
     go("experiments/replay/workday_checks.py", str(REPO))
     go("experiments/replay/last_two_slots.py", str(REPO))
+    go("experiments/replay/check_openings.py")
     if not args.proof_only:
         go(c + "selection.py")
+        go("experiments/replay/opening_plot.py")
+        go("experiments/replay/evening_plot.py")
+        go("experiments/replay/evening.py")
+        go("experiments/replay/small_cases.py")
         assert read(cert / "selection.json") == read(ref / "selection.json")
         go("experiments/validate.py")
         go(c + "theory/check.py")
@@ -142,6 +147,13 @@ def run(args, root):
     if args.output:
         outputs = [
             "experiments/replay/table.csv",
+            "experiments/replay/table_ii.csv",
+            "experiments/replay/coverage.csv",
+            "experiments/replay/opening.csv",
+            "experiments/replay/losses.csv",
+            "experiments/replay/evening.json",
+            "experiments/replay/same_objective.json",
+            "experiments/replay/slack.csv",
             "certification/conflicts.csv",
             "certification/exact_tracking.csv",
             "certification/independent_pairs/results.json",

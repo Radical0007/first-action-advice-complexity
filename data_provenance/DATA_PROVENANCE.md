@@ -14,7 +14,7 @@ The quarter-hour CSV contains 201,604 observations. Preprocessing uses the 2019-
 
 ## Replay population
 
-The nominal sample has 30 static snapshots and 1,800 static profiles. The dynamic sample uses 20 workdays from 2019-09-03 through 2019-10-08, with 1,396 session appearances and 891 within-window arrivals. Individual energy limits use half-hour overlap with the 07:00–21:00 local replay window. Regimes share the same snapshots and workdays. [Clipping, utilization and replay results](../docs/EXTENDED_EXPERIMENTS.md)
+The nominal sample has 30 static snapshots and 1,800 static profiles. The dynamic sample uses 20 workdays from 2019-09-03 through 2019-10-08, with 1,396 session appearances and 891 within-window arrivals. Individual energy limits use half-hour overlap with the 07:00–21:00 local replay window. Regimes share the same snapshots and workdays. [Clipping, utilization and replay results](../replication/experiments/replay/table.csv)
 
 ## Source fingerprints
 
@@ -34,7 +34,7 @@ Register with Caltech and set `ACN_API_TOKEN` in the calling environment. The do
 python src/real_trace_replay/exp6_real_trace/download.py
 python src/real_trace_replay/check_inputs.py
 python src/real_trace_replay/exp6_real_trace/run.py
-python src/real_trace_replay/exp6b_congested_real_trace/run.py
+python -B replication/experiments/replay/replay.py
 ```
 
-Synthetic fleet experiments that require only grid shapes can use `download.py --grid-only`. [Dispatch and replay commands](../docs/REPRODUCTION.md#run-the-full-dispatch-and-replay-experiments)
+Synthetic fleet experiments that require only grid shapes can use `download.py --grid-only`. [Dispatch and replay commands](../replication/README.md#workday-replay)
