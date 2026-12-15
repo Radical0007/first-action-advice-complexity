@@ -1,4 +1,4 @@
-"""Secondary objectives for the workplace reference plans in Section VII-D.
+"""Secondary objectives for the workplace reference plans in Section VII-C.
 
 Use Python 3.11, pinned requirements and 20 processed day files as
 described in replication/README.md. Run from the repository root:
@@ -9,7 +9,7 @@ The same three controllers and first-switch comparison are used for every
 reference. Both secondary objectives keep the original minimum total
 absolute deviation from the scaled signal. Peak limits the largest single
 deviation and ramp limits the largest change between consecutive slots.
-The three selections enter Table II. Each comparison fixes one plan.
+The controller comparisons hold the chosen plan fixed.
 No session data or identifiers are written.
 """
 from pathlib import Path

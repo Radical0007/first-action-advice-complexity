@@ -110,6 +110,7 @@ def run(args, root):
             ["fleet", "training_min", "rounded_original_covers_all", "universal_min", "bits"],
         )
     go(c + "theory/horizon.py")
+    go(c + "theory/last_vehicle.py")
     go(c + "exact_tracking.py", "--output", str(cert / "exact_tracking.csv"))
     if digest(cert / "exact_tracking.csv") != digest(ref / "exact_tracking.csv"):
         raise ValueError("Exact-tracking lower bounds differ from the archive.")
@@ -134,6 +135,7 @@ def run(args, root):
     go("experiments/replay/last_two_slots.py", str(REPO))
     go("experiments/replay/check_openings.py")
     go("experiments/replay/evening_exact.py")
+    go("experiments/replay/deadline.py")
     if not args.proof_only:
         go(c + "selection.py")
         go("experiments/replay/opening_plot.py")
@@ -145,8 +147,18 @@ def run(args, root):
         go(c + "theory/check.py")
         a, b = [read(path / "theory/results.json") for path in (ref, cert)]
         assert all(a[k] == b[k] for k in a if k != "python")
+        go("dispatch_figures.py")
+        for name in ["fleets", "deadline"]:
+            figure = root / "figures" / (name + ".pdf")
+            if not figure.is_file() or not figure.read_bytes().startswith(b"%PDF-"):
+                raise ValueError(f"Missing or invalid figure: {name}")
+    table = Path("experiments/replay/workplace_openings.csv")
+    go("paper_tables.py", "--out", str(root / table))
+    if (HOME / table).read_text("utf8") != (root / table).read_text("utf8"):
+        raise ValueError("Recomputed opening table differs from Table II.")
     if args.output:
         outputs = [
+            table,
             "experiments/replay/table.csv",
             "experiments/replay/table_ii.csv",
             "experiments/replay/coverage.csv",
@@ -162,7 +174,7 @@ def run(args, root):
             "certification/independent_zero/results.json",
         ]
         if not args.proof_only:
-            outputs.extend(["certification/figures", "certification/selection.csv"])
+            outputs.extend(["figures", "certification/figures", "certification/selection.csv"])
         for name in outputs:
             src = root / name
             if not src.exists():

@@ -185,7 +185,7 @@ def details(bundle, source, cases, first, gain, measure):
 
 
 def check_references(cases, daily, summary):
-    """Verify mean errors, target counts, daily membership and Table II."""
+    """Verify mean errors, target counts, daily membership and the controller comparison."""
     with daily.open(encoding='utf-8-sig', newline='') as f:
         rows = list(csv.DictReader(f))
     reported = json.loads(summary.read_text('utf-8-sig'))
@@ -222,7 +222,7 @@ def check_references(cases, daily, summary):
                             slots = cases[regime, date].values()
                             peak = max(100 * abs(float(t[method + '_kw']) - float(t['target_kw']))
                                        / float(t[norm + '_kw']) for t in slots if float(t[norm + '_kw']) > 0)
-                            close(peak, value, 'Table II daily peak')
+                            close(peak, value, 'Controller comparison daily peak')
                     close(fmean(errors), methods[method]['mean_' + norm + '_pct'], 'Daily mean')
                     count = sum(e <= 2 + TOL for e in errors)
                     check(count == methods[method][norm + '_days'], 'Days within 2%')

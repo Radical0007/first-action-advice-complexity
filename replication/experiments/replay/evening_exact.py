@@ -1,4 +1,4 @@
-"""Exact arithmetic for Section VII-E and Fig. 3.
+"""Exact arithmetic for Section VII-D and Fig. 3.
 
 Default: check aggregate identities against the released replay, using the
 standard library. With --source also reconstruct an exact dispatch vertex

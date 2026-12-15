@@ -1,0 +1,4 @@
+opening,median_pct,max_pct,days_all_plans_at_2pct,days_optimal_at_2pct
+Base,0.84,2.53,19,20
+Peak,0.84,1.17,20,20
+Ramp,0.84,1.42,20,20

@@ -2,15 +2,15 @@ cff-version: 1.2.0
 message: "Please cite the software version used in your analysis and the accompanying manuscript."
 title: "How Much Future Information Does an EV Fleet Need for Its First Dispatch?"
 type: software
-version: "tsg-v1.3"
-date-released: 2026-12-14
+version: "tsg-v1.4"
+date-released: 2026-12-16
 authors:
   - family-names: Jiang
     given-names: Yi
   - family-names: Wang
     given-names: Boling
 repository-code: "https://github.com/Radical0007/first-action-advice-complexity"
-url: "https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.3"
+url: "https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.4"
 license: MIT
 keywords:
   - electric vehicle charging
