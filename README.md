@@ -1,6 +1,6 @@
 # How Much Future Information Does an EV Fleet Need for Its First Dispatch?
 
-**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.3](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.3) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.3.zip)
+**Yi Jiang and Boling Wang** · [Reproducible version tsg-v1.4](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.4) · [Download code and data](https://github.com/Radical0007/first-action-advice-complexity/archive/refs/tags/tsg-v1.4.zip)
 
 Two vehicles can share one unit of power now. Depending on the future requests, the only feasible split can be 1–0, 0–1 or ½–½. The [worked example](certificates/example1/example1_certificate.json) gives the three plans.
 
@@ -8,63 +8,55 @@ We count one message sent before the first dispatch. The initial request and eve
 
 Two worst-case rates describe exact tracking. The first tends to 1.585 bits per vehicle as fleet size grows with no cap on the horizon. The second tends to one bit per future slot as the horizon grows with no cap on fleet size. With a positive tolerance relative to the capacity still online, the message length stays bounded as both grow.
 
-## The same 40 fleets at two tolerances
+## Reproduce the paper
 
-Each synthetic fleet has 100 EVs, one initial request and up to 24 future slots. Exact tracking requires **at least six bits on each fleet**. At 2% tolerance, **39 fleets need at most one bit**. On A106, exact tracking requires at least 14 bits and the minimum at 2% is two bits. The [paired results](replication/certification/exact_tracking.csv) distinguish lower bounds from certified minima.
-
-## Three questions at 2% tolerance
-
-| Question | Result | Evidence |
-| --- | --- | --- |
-| What is the minimum to serve **every feasible plan**, allowing the entries to change? | 6 fleets need zero bits, 33 need one, 1 needs two | [Per-fleet minima](replication/certification/continuum/cover.csv) |
-| How often do the menus fitted on 50 plans serve a new plan on the same fleet? | 17,936 of 18,000 plans. A single member chosen in hindsight serves 14,449. | [Selection counts](replication/certification/selection.csv) |
-| Does passing all 450 held-out tests imply universal coverage? | 33 fitted menus passed every test. Only 27 of those covered every feasible plan. | [Exact checks](replication/certification/independent_pairs/results.json) |
-
-The [replication guide](replication/README.md) explains how to read the arrays, reconstruct the witnesses, and repeat the workplace replays.
-
-## A workplace example
-
-Two plans for the same day have identical power requests through 18:00. Both minimize total deviation from the external signal. Only one vehicle remains after 19:00. The two plans ask it to draw 1.60 and 5.68 kWh from then on. Its charger can supply only 3.33 kWh between 18:30 and 19:00.
-
-At 2% of the online capacity a message must distinguish these futures by 18:00. [Two possible allocations](replication/README.md#a-bit-before-the-requests-diverge) suffice to cover every feasible plan sharing this prefix, even for exact tracking. The same example needs no message at 2% of the installed site capacity.
-
-At the 07:00 requests of the base plans on 20 days with measured demands, the LLF first allocation allowed exact continuation of every selected plan. With a 2% online band it covered all physically feasible alternatives at that first power on five days. A single optimized allocation covered them on 19 days. The remaining day required exactly one bit. Restricting alternatives to plans with minimum total deviation made a single allocation sufficient on that date. This comparison holds all session windows and demands fixed.
-
-On every date in each scenario, at least one of the three plans let LLF meet the 2% online target. On how many dates did LLF meet it for all three? The [paired comparison](replication/README.md#comparing-three-plans-on-the-same-date) gives 13, 10 and 9 days for measured demand, high demand and reduced ratings, respectively.
-
-In these replays the depot knew all sessions overlapping the current half hour. Only the aggregator knew later arrivals and requests. Of the 180 replays, LLF met the online target in 145. A4C and the portfolio passed all 145 and added 13 and 17, respectively. Each missed two replays where LLF* succeeded. The [controller comparison](replication/README.md#comparing-controllers-on-the-same-plan) pairs each result with the same date, scenario and plan.
-
-LLF missed the online target in 35 replays. In 29 of those cases reallocating the same total power at the decisive slot could have preserved a feasible continuation. Under both stresses LLF met the site target on all 20 ramp-minimized plans. Prorating laxity by the available charging time also let LLF meet the online target every day with those references. The [workday methods](replication/README.md#opening-allocations-and-irreversible-losses) explain the two denominators, plan selection and timing.
-
-## Verify the experiments
-
-Use Python 3.11. Run these commands in the repository root.
+Use Python 3.11. The full audit starts in a temporary copy and writes figures, tables and certificates to the output directory.
 
 ```sh
 python -m pip install -r requirements.txt
 python -B replication/verify.py --output runs/audit
 ```
 
-The audit runs offline after installation. It checks the example, the lower and upper bounds on all 40 fleets, the frozen menus on 18,000 held-out plans and the workday statistics. It also redraws Figs. 2 and 3 from the archived observations. All computations run in a temporary copy. The output option saves the two figures and audit records under `runs/audit`.
+After installation this runs offline. The [replication guide](replication/README.md) also gives the procedure for reconstruction from session data. For a quick look at the numbers, the following two scripts use the Python standard library alone.
 
-For the integer checks and workday analysis alone, install NumPy 1.26.3 and run `python -B replication/verify.py --proof-only`. To regenerate the synthetic fleets from their seeds, use `python -B replication/verify.py --rebuild --workers 4`.
+```sh
+python -B replication/paper_tables.py
+python -B replication/experiments/replay/deadline.py
+```
 
-## Find a result
+Use `python -B replication/verify.py --proof-only` for the certificate and workday checks with NumPy. To regenerate the 40 synthetic fleets and refit their menus, use `python -B replication/verify.py --rebuild --workers 4`.
 
-| In the article | What to inspect | Where to start |
+| Paper | Question | Implementation and evidence |
 | --- | --- | --- |
-| Example 1 and Table I | Three incompatible first allocations | [Exact example audit](src/exact_certificates/example1/audit_example1.py) |
-| Sections III–V and Fig. 1 | Priority rule, rounding, staircase and separation checks on small instances | [Rational checks](replication/certification/theory/check.py) · [Horizon tests](replication/certification/theory/horizon.py) |
-| Section VI and Algorithm 1 | Four classes, LLF defaults, tie handling and scoring | [Controller specification](docs/ALGORITHM_SPEC.md) · [Implementation](src/fleet_and_dispatch/exp5b_anchored_controller/anchored.py) |
-| Section VII-A and Appendix E | Exact-tracking lower bounds for the same initial requests | [Reconstruction](replication/certification/exact_tracking.py) · [Paired results](replication/certification/exact_tracking.csv) |
-| Section VII-A and Appendix E | Minimum size at 2% over the continuous plan set on each fleet | [40 results](replication/certification/continuum/cover.csv) · [37 conflicts](replication/certification/conflicts.csv) |
-| Fig. 2(a) | Three plans on fleet A106 and the cuts that force three choices | [Plans and masks](replication/certification/continuum/three_plans.json) · [Arithmetic](replication/certification/conflicts.py) |
-| Fig. 2(b) and Section VII-B | Comparing a fixed member with selection by plan | [Counts by fleet](replication/certification/selection.csv) · [Selection and plots](replication/certification/selection.py) |
-| Section VII-B | State-based menus at each bit budget | [Fitted policies and benchmarks](replication/experiments/menus) · [Coverage](replication/experiments/menus/results/budget.csv) |
-| Section VII-C and Appendix E | Coverage at each initial request with known sessions | [Opening tolerance bounds](replication/experiments/replay/coverage.csv) · [Integer checks](replication/experiments/replay/opening.py) · [All subsets](replication/experiments/replay/all_subsets.py) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
-| Table II | Same dates and controllers, three choices of reference | [Nine rows](replication/experiments/replay/table_ii.csv) · [Daily errors](replication/experiments/replay/reference_days.csv) · [Prorated LLF and other controls](replication/experiments/replay/slack.csv) |
-| Section VII-D | Repeated dispatch and the first irreversible loss of feasibility | [Events](replication/experiments/replay/losses.csv) · [Continuation tests](replication/experiments/replay/continuation.py) · [Aggregate audit](replication/experiments/replay/check_openings.py) |
-| Section VII-E and Fig. 3 | One bit by 18:00 on September 30 | [Intervals](replication/experiments/replay/evening.json) · [Replay](replication/experiments/replay/evening.py) · [Rational check](replication/experiments/replay/evening_exact.py) |
+| Table I | Can three plans force different allocations on just two EVs? | [Example 1](src/exact_certificates/example1/audit_example1.py) |
+| Sections III–V, Fig. 1 | How do the two exact rates and the tolerance bound arise? | [Small rational cases](replication/certification/theory/check.py) · [Horizon enumeration](replication/certification/theory/horizon.py) |
+| Section VI | When do two entries suffice? | [Pair test](replication/certification/independent_pairs/verify_pairs.py) · [One remaining EV](replication/certification/theory/last_vehicle.py) |
+| Section VII-A, Fig. 2(a) | How much does a 2% tolerance save? | [Exact lower bounds](replication/certification/exact_tracking.csv) · [Minima at 2%](replication/certification/continuum/cover.csv) |
+| Fig. 2(b), Appendix E | Why are two entries insufficient on A106? | [Three plans](replication/certification/continuum/three_plans.json) · [Cut inequalities](replication/certification/conflicts.py) |
+| Section VII-B | What do the fitted menus miss? | [Fitting](replication/experiments/menus/run.py) · [Training](replication/experiments/menus/results/certificates.csv) · [Held-out plans](replication/certification/selection.csv) · [Full coverage tests](replication/certification/independent_pairs/results.json) |
+| Section VII-C, Table II | When can the depot start without a message? | [Opening table](replication/experiments/replay/workplace_openings.csv) · [All opening requests](replication/experiments/replay/coverage.csv) · [Minimum-deviation plans](replication/experiments/replay/same_objective.py) |
+| Section VII-D, Fig. 3, Appendix F | How late can a message arrive? | [Two plans](replication/experiments/replay/evening.json) · [Exact reconstruction](replication/experiments/replay/evening_exact.py) · [Critical tolerances](replication/experiments/replay/deadline.py) |
+| Figs. 2–3 and Table II | How do I reproduce the plots and table? | [Figures](replication/dispatch_figures.py) · [Table and sample counts](replication/paper_tables.py) |
+
+## Forty fleets at two tolerances
+
+The comparisons hold the fleet and the first request fixed. Each fleet has 100 EVs and up to 24 future slots. Exact tracking requires at least six bits on every fleet. At 2% of connected capacity the certified minima are zero bits on six fleets, one on 33 fleets and two on A106.
+
+There are two different counts of 33. Of the menus fitted to 50 training plans, 33 passed all 450 held-out tests on their fleet, including some on fleets that need no message. Only 29 of those 33 fleets have a minimum of exactly one bit. Full coverage held for 27 fitted menus. Replacing the allocations repaired all six menus that passed every test but missed a feasible plan. A106 passed 449 tests, yet three entries are necessary.
+
+## A workplace example
+
+Charging sessions come from ACN-Data at the Jet Propulsion Laboratory. The power requests are constructed. Each row of Table II uses the same 20 workdays with measured demand. We hold all session windows and energy demands fixed, and allow a different first allocation on each date and at each opening request.
+
+* At the Base opening, the least-laxity-first (LLF) allocation left an exact continuation for Base on every day. At 2% tolerance it preserved every feasible plan with that opening on five days. A single optimized allocation per day did so on 19. On September 9 one bit was necessary at 157.31 kW until the alternatives were restricted to minimum-deviation plans.
+* On September 30 two plans with the same minimum total deviation have identical requests through the slot starting at 18:00. From 19:00 on, the last EV must draw either 1.601 or 5.675 kWh. Its limit between 18:30 and 19:00 is 3.328 kWh. At 2% of online capacity, one bit by 18:00 is necessary and sufficient for all feasible plans sharing this prefix.
+* The [exact calculation](replication/README.md#critical-tolerances-without-an-index) gives the least tolerance for dispensing with the bit. It is about 5.93% of online capacity or 0.216% of the 52-port site rating. Knowing that the aggregator also minimizes the largest ramp fixes the late energy at its lower endpoint.
+
+## Additional controller comparisons
+
+These experiments count repeated interventions over entire days. They use a different information pattern from the opening tests. At each step the dispatcher knows current sessions, including arrivals in that slot. Only the aggregator knows future arrivals and requests. For each plan the three-bit controllers compare candidates on their own trajectories. See the [rule definitions](docs/ALGORITHM_SPEC.md), [implementation](src/fleet_and_dispatch/exp5b_anchored_controller/anchored.py) and [daily results](replication/experiments/replay/reference_days.csv).
+
+Across 180 paired replays on the same 20 dates, LLF met the online target in 145. A4C and the portfolio retained those successes and added 13 and 17, respectively. Each missed two replays where LLF with prorated laxity succeeded. With the Base plan under either stress, A4C increased the mean daily peak error. With the ramp-minimizing plan under either stress, LLF with prorated laxity met both targets on every day. The [controller comparison](replication/README.md#comparing-controllers-on-the-same-plan) retains both capacity conventions, all three plan choices, all scenarios and the paired exceptions.
 
 ## Data and attribution
 

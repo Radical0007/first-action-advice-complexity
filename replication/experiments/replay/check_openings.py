@@ -235,7 +235,7 @@ if __name__ == "__main__":
         raise RuntimeError("Enable Python assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--compare", type=Path)
-    parser.add_argument("--out", type=Path, help="new file for Table II")
+    parser.add_argument("--out", type=Path, help="new file for the controller comparison")
     args = parser.parse_args()
     table = verify(args.compare or HERE)
     if args.compare:
@@ -248,4 +248,4 @@ if __name__ == "__main__":
     else:
         from_archive = load(HERE / "table_ii.csv")
         assert from_archive == [{k: str(v) for k, v in r.items()} for r in table]
-        print("Table II agrees with all nine day groups.")
+        print("The controller comparison agrees with all nine day groups.")

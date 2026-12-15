@@ -8,7 +8,20 @@ Run the commands below from the repository root. The tested environment used Pyt
 | `python -B replication/verify.py --output runs/audit` | Also tests the finite samples, checks the paired bootstrap and small theoretical instances, and regenerates the empirical figures. |
 | `python -B replication/verify.py --rebuild --workers 4 --output runs/rebuilt` | Starts without any stored synthetic inputs, fitted menus or covering allocations in the temporary results folders. Regenerates them and runs the checks above. The repair constraints and slot orders in the construction code specify how to recover the final witnesses. |
 
-The main figures appear in `certification/figures/choices.pdf` and `certification/figures/evening.pdf` under the chosen output directory. Other generated plots include `budgets.pdf` for the tested index lengths, `openings.pdf` for initial requests and `switches.pdf` for an additional intervention example.
+The published plots are `figures/fleets.pdf` and `figures/deadline.pdf` under the output directory. The opening comparison in Table II is `experiments/replay/workplace_openings.csv`. Other files under `certification/figures` show the fitted menus, controller budgets, opening cases and individual interventions. The separate nine-row `table_ii.csv` retains its original filename for reproducibility and reports full-day controller comparisons.
+
+### Direct checks
+
+Run these commands in the repository root. The first three need only the standard library.
+
+```sh
+python -B replication/paper_tables.py --out runs/table_ii_openings.csv
+python -B replication/certification/theory/last_vehicle.py
+python -B replication/experiments/replay/deadline.py
+python -B replication/dispatch_figures.py --out runs/figures
+```
+
+The [table script](paper_tables.py) computes medians and maxima separately for the certified lower and upper bounds. It requires the two results to agree at the reported precision and verifies every 2% classification. The [last-vehicle enumeration](certification/theory/last_vehicle.py) constructs all 179,256 integer schedules on a small grid. It compares the common first allocations against the predicted interval intersection in 34,292 states, including 9,272 at equality. These checks illustrate the argument for real-valued rates.
 
 ## From a fleet to a frozen menu
 
@@ -18,11 +31,11 @@ The main figures appear in `certification/figures/choices.pdf` and `certificatio
 * Family B has 25 EVs in each of four groups. The first stays for 5–7 slots at about half utilization. The other three stay for 16–25 slots, with 1.1–2.9 slots of charge, 1.1–2.9 slots of idle time, or 38–62% utilization. Ratings span 3.7–74 kW.
 * Each request is uniform in the central 30% of the feasible initial interval before rounding. Demand and power use a grid of 0.0001 in unit-length slots. The generator cycles through Gaussian, early-heavy, late-heavy, duck, alternating and pulse weights. It maximizes weighted future power at the given initial total and rejects repeated plans.
 
-[The fit](experiments/menus/run.py) uses 50 plans per state. It minimizes the largest score under a common first action. When this exceeds 2%, the generating actions give a matrix of cross-scores. The first pair maximizing the sum in both directions seeds the groups. Ties in assignment go to the second seed. The fit allows one reassignment and refit. It then draws 450 distinct test plans per fleet.
+[The fit](experiments/menus/run.py) uses 50 plans per state. It minimizes the largest score under a common first action. When this exceeds 2%, the generating actions give a matrix of cross-scores. The first pair maximizing the sum in both directions seeds the groups. Ties in assignment go to the second seed. The fit allows one reassignment and refit. The groups are nonempty in these fits. The code raises an error for an empty group. It then draws 450 distinct test plans per fleet.
 
 The arrays in [results](experiments/menus/results) have one file per state. In each NPZ, `c`, `d`, `ends` and `p0` give the state. The integer `train` and `test` arrays include slot 0 and use 10,000 ticks per unit. `single` and `menu` store fitted powers in physical units. Row 0 of `test_errors` is the single minimax baseline. Remaining rows correspond to menu entries. The integer arrays under `results/certificates` use 10 billion ticks per unit. [The threshold audit](experiments/menus/certify.py) checks 50,400 decisions across the 18,000 test plans.
 
-On A105 the initial pair served 46 training plans and 439 test plans. Reassigning by symmetric cross-scores gave a separate pair that served all 50 training plans. All validation counts retain the original pair. The descriptive interval in Section VII-B resamples 20 whole fleets within each family with replacement, preserving paired outcomes over 20,000 draws with seed 20261212.
+On A105 the initial pair served 46 training plans and 439 test plans. Reassigning by symmetric cross-scores gave a separate pair that served all 50 training plans. All validation counts retain the original pair. The auxiliary paired bootstrap resamples 20 whole fleets within each family with replacement, preserving paired outcomes over 20,000 draws with seed 20261212.
 
 ## Comparing exact tracking with 2% on the same fleet
 
@@ -33,7 +46,7 @@ Run `python -B replication/certification/exact_tracking.py` for this check alone
 * The script counts distinct forced vectors for each cutoff. It uses the largest count on each fleet separately, selecting the earliest cutoff in a tie. It never adds counts across cutoffs. Call that count `incompatible_plans`. The column `exact_bit_lower_bound` is the ceiling of its base-two logarithm. It is a lower bound, and the true optimum might be larger.
 * `entries_at_2pct` and `bits_at_2pct` are certified **minima** over the entire feasible plan set, read from [the coverage table](certification/continuum/cover.csv). Run `replication/verify.py --proof-only` for the underlying certificates. Sample coverage plays no part in these two columns.
 
-The earlier release [tsg-v1.0](https://github.com/Radical0007/first-action-advice-complexity/tree/tsg-v1.0) contains the same 40 input arrays and the same 2% certificates. This release adds the paired check and [finite tests of the horizon proof](certification/theory/horizon.py).
+The [finite horizon checks](certification/theory/horizon.py) use synthetic staircases on small grids. Their fleet sizes and deadlines differ from those in the paired 100-EV comparison.
 
 ## Checking all feasible plans at 2%
 
@@ -62,9 +75,9 @@ python -B replication/experiments/replay/analyze.py --input runs/first_dispatch/
 
 The replay can also read an existing folder of 20 processed day files with `--source PATH`. Each day needs a matching `dynamicNN.npz` and `dynamicNN.json`. The default folder is `runs/exp6_real_trace/raw`. Each schedule starts from the same obligations. On the first difference between A4C and LLF evaluated on the A4C state, the first-switch policy takes the A4C action once. Subsequent LLF actions use its own residual demands. The replay checks the power boxes, clipped totals, departure feasibility and final energy deliveries. It writes only aggregate rows to the output CSV.
 
-## Opening allocations and irreversible losses
+## Full-day controller experiments
 
-[Table II](experiments/replay/table_ii.csv) uses 20 dates, each with three demand or capacity scenarios and three ways to select the reference. The 180 replays include the same days multiple times. We do not treat them as independent days. All policies in a row track the same reference. The external signal is a test input. Observed meter totals and currents estimate energy delivered in the overlap with 07:00–21:00 local time. This in-window energy serves as the request for the measured-demand scenario. The dispatcher knows the sessions with positive overlap in the current half hour, including partial arrivals, and their individual deadlines and demands. Later sessions are hidden from the dispatcher during replay. Of 1,396 sessions, 808 overlap the first slot. Of these 808 sessions, 303 begin strictly after 07:00. The other 588 sessions in the data start at or after 07:30. This slot model assumes information on arrivals within the current half hour at dispatch time.
+[The nine-row controller table](experiments/replay/table_ii.csv) uses 20 dates, each with three demand or capacity scenarios and three ways to select the reference. The 180 replays include the same days multiple times. We do not treat them as independent days. All policies in a row track the same reference. The external signal is a test input. Observed meter totals and currents estimate energy delivered in the overlap with 07:00–21:00 local time. This in-window energy serves as the request for the measured-demand scenario. The dispatcher knows the sessions with positive overlap in the current half hour, including partial arrivals, and their individual deadlines and demands. Later sessions are hidden from the dispatcher during replay. Of 1,396 sessions, 808 overlap the first slot. Of these 808 sessions, 303 begin strictly after 07:00. The other 588 sessions in the data start at or after 07:30. This slot model assumes information on arrivals within the current half hour at dispatch time.
 
 The stress scenarios multiply each energy demand by 2.5 or reduce all port limits by half. We then cap demand at 95% of each session’s deliverable energy. The cap binds in 537 and 418 sessions, respectively. Each scenario has its own reference optimization. Comparisons across controllers hold the transformed data fixed.
 
@@ -74,7 +87,7 @@ The base, peak and ramp selections first minimize the sum of absolute deviations
 
 [Daily errors](experiments/replay/reference_days.csv) and [unrounded means](experiments/replay/reference_choice.json) use percentages. Online divides by total prorated capacity in each slot, including connected EVs that have already finished. Site uses all 52 port ratings in that scenario. Each entry in the table averages daily maxima or counts days whose maximum is at most 2%. Slots with no capacity have zero power and zero error. Every daily value behind a mean printed as 0.00 is below 0.0000001%.
 
-Both LLF columns in Table II use no index. LLF ranks the current vehicles by the full-slot energy laxity specified in [the algorithm description](../docs/ALGORITHM_SPEC.md). LLF* instead uses the sum of the session’s prorated limits from now to departure, minus its outstanding demand. Both enforce the exact same prorated physical bounds. A4C and the portfolio use LLF as their default and three bits per active half hour. Their selection LPs minimize online errors even when assessing site errors.
+Both LLF columns in this table use no index. LLF ranks the current vehicles by the full-slot energy laxity specified in [the algorithm description](../docs/ALGORITHM_SPEC.md). LLF* instead uses the sum of the session’s prorated limits from now to departure, minus its outstanding demand. Both enforce the exact same prorated physical bounds. A4C and the portfolio use LLF as their default and three bits per active half hour. Their selection LPs minimize online errors even when assessing site errors.
 
 The [sensitivity results](experiments/replay/slack.csv) add two more zero-index controls alongside LLF*. Uniform gives each EV the same fraction of its margin. Level equalizes next-slot energy slack subject to each EV’s bounds. Over 180 replays LLF, LLF*, Level and Uniform exceed the online target in 35, 31, 32 and 180 cases. With Ramp under either stress, LLF* and Level meet both targets on all 20 dates. As a separate robustness test, the two columns beginning with `fixed_prorated_` reoptimize each secondary objective subject to the original Base first request. Under either stress, LLF* also meets both bands on all twenty dates with the Ramp solution in this restricted problem. At the measured-demand Base opening requests, LLF* and Level each cover all feasible alternatives at 2% on seven days. The [implementation](experiments/replay/slack.py) never uses a later request or another session's future arrival in making these assignments.
 
@@ -82,7 +95,7 @@ The [sensitivity results](experiments/replay/slack.csv) add two more zero-index 
 
 For each date and scenario, at least one of the three plans allowed LLF to meet the online target. LLF met the target on all three on 13 of 20 days with measured demand, 10 with high demand and 9 with lower port ratings. These counts compare the three computed plans in hindsight. They do not quantify coverage of all minimizers.
 
-Run the following in the root of the `tsg-v1.3` download or the current repository. The [daily table](experiments/replay/reference_days.csv) records percentages. The minimum tests success on at least one plan, the maximum on all three.
+Run the following in the root of the `tsg-v1.4` download or the current repository. The [daily table](experiments/replay/reference_days.csv) records percentages. The minimum tests success on at least one plan, the maximum on all three.
 
 ```python
 import csv
@@ -113,7 +126,7 @@ The plans can have different first requests. To repeat the comparison after fixi
 
 The three scenarios and three plan choices reuse the same 20 dates. To compare controllers, hold the date, scenario and plan fixed. Of these 180 replays, LLF met the 2% online target in 145. Both three-bit controllers passed those 145. A4C passed 13 more and the portfolio 17 more. Against LLF* each missed two replays that LLF* passed. The sets of two differ between controllers.
 
-Use this check in the root of the `tsg-v1.3` download or the current repository. It joins the full-day results by key before comparing pass sets. The [loss events](experiments/replay/losses.csv) address a separate question about changing just one decision from an LLF state.
+Use this check in the root of the `tsg-v1.4` download or the current repository. It joins the full-day results by key before comparing pass sets. The [loss events](experiments/replay/losses.csv) address a separate question about changing just one decision from an LLF state.
 
 ```python
 import csv
@@ -152,7 +165,13 @@ for method in ("a4c", "portfolio"):
 | A4C | 145 | 13 | 0 | 11 | 2 |
 | Portfolio | 145 | 17 | 0 | 15 | 2 |
 
-Passing a threshold and reducing the mean peak error can give different rankings. With the Base plan under either stress, A4C passed the online target on two more dates than LLF but had a higher mean daily peak error. See [Table II](experiments/replay/table_ii.csv).
+Passing a threshold and reducing the mean peak error can give different rankings. With the Base plan under either stress, A4C passed the online target on two more dates than LLF but had a higher mean daily peak error. See [the nine-row controller table](experiments/replay/table_ii.csv).
+
+## Opening requests and the timing of a message
+
+Table II compares three ways of setting the opening power at measured demand. Each uses the same 20 dates. In all three rows the dispatcher may choose a different allocation for each date. The [first two numerical columns](experiments/replay/workplace_openings.csv) are the median and maximum over the dates of the least online tolerance admitting one allocation for every feasible profile at that opening. The last two columns fix the tolerance at 2%. The alternatives either include all such profiles or only those attaining the minimum total absolute deviation from the shared target.
+
+For the [test signals](../data_provenance/DATA_PROVENANCE.md) we average consecutive quarter-hour values to obtain a German half-hour shape. We pair the workdays and the selected shapes in order, aligning 07:00–21:00 by local clock time. A common multiplier makes the target energy equal to the total session demand that day. The shape is an independent input to a tracking experiment. It does not represent contemporaneous local load or a historical dispatch order.
 
 ### All plans with the same opening request
 
@@ -185,7 +204,7 @@ For one of the entries only 128 cuts fail over the physical set. Each takes the 
 
 [Loss times](experiments/replay/losses.csv) use the original three selections without fixing the initial request. The dispatcher sees current data. The aggregator knows future arrivals and the plan. For each LLF failure the [diagnostic](experiments/replay/continuation.py) fixes ever longer prefixes of individual allocations. After each prefix it minimizes the largest relative error to the end of the day, also accounting for observed errors. The conditions of feasibility are nested. The first prefix for which this minimum exceeds 2% ends at slot `loss`. The first actual violation is at `miss`. LLF projects the requested power onto the attainable interval, so a failure must become unavoidable before a violation is observed.
 
-The columns ending in `_pct` are percentages. The `before` and `after` values bracket the decisive assignment. Keeping its total power and reoptimizing that slot and the future gives `fixed_sum`. The A4C and portfolio columns replace just that allocation at the same LLF state by the corresponding three-bit decision. Both use their usual online score. The proportional check gives each vehicle the same fraction of its remaining margin. All three are followed by unrestricted optimal schedules. These tests assess the existence of a continuation. Table II instead runs each rule from the start on its own states.
+The columns ending in `_pct` are percentages. The `before` and `after` values bracket the decisive assignment. Keeping its total power and reoptimizing that slot and the future gives `fixed_sum`. The A4C and portfolio columns replace just that allocation at the same LLF state by the corresponding three-bit decision. Both use their usual online score. The proportional check gives each vehicle the same fraction of its remaining margin. All three are followed by unrestricted optimal schedules. These tests assess the existence of a continuation. The controller table runs each rule from the start on its own states.
 
 ### A bit before the requests diverge
 
@@ -198,11 +217,24 @@ The [calculation](experiments/replay/evening.py) uses half-hour energies in kWh.
 
 The figures are rounded. The first total is the energy due from 18:00 onward. The second subtrahend is the energy requested in slot t. The bounds use the original EV demands and are attained in full-horizon LPs without fixing any individual allocation.
 
-Both rules tracked Ramp identically before t. Given that prefix, the observed portfolio and LLF actions in slot t leave the last EV owing 4.928651 and 5.675021 kWh, respectively. With r remaining, the EV must take r − E in slot u. All other EVs must finish by 19:00 and no new EVs arrive. The feasible intervals [r − 3.328, r] overlap and their union is the entire range of E. Selecting just one of these two actions at 18:00 suffices. At 18:30 the request determines the last EV’s share after finishing the others, and from 19:00 that EV takes the entire request. This two-entry menu is separate from the three-bit repeated dispatch in Table II.
+Both rules tracked Ramp identically before t. Given that prefix, the observed portfolio and LLF actions in slot t leave the last EV owing 4.928651 and 5.675021 kWh, respectively. With r remaining, the EV must take r − E in slot u. All other EVs must finish by 19:00 and no new EVs arrive. The feasible intervals [r − 3.328, r] overlap and their union is the entire range of E. Selecting just one of these two actions at 18:00 suffices. At 18:30 the request determines the last EV’s share after finishing the others, and from 19:00 that EV takes the entire request. This two-entry menu is separate from the three-bit comparisons in the controller table.
 
 If there is no distinguishing information through t, the last EV owes the same amount under both extreme plans. It can receive at most 3.328 kWh more in u in one plan than the other. The plans differ by 4.074370 kWh in S. At 2% the combined allowance over S is only 0.251745 kWh. This proves necessity even if the common prefix allocations are allowed to differ from those used in the example. The joint LP independently gives a minimum tolerance of 5.92958% when those allocations must coincide through t and zero when they must coincide only through 17:30. With the site denominator, LLF can shift any deficit in u to later slots. That deficit is at most 0.746371 kWh against 3.46112 kWh per slot.
 
 The example was identified by examining the replays. The argument establishes a lower bound for this family. Its prevalence in other fleets is unknown. The tests additionally construct both extreme splits of the last two active slots for each of 103 energy values, including the two overlap endpoints. The interval proof covers the continuum between tests.
+
+### Critical tolerances without an index
+
+The [independent check](experiments/replay/deadline.py) works in rational arithmetic on [the exact endpoint record](experiments/replay/evening_exact.json). Call the endpoint energies after 19:00 L and H, the last EV's limit in the 18:30 slot c, and the gap g = H − L − c. The two plans can differ by at most c in what the last EV receives at 18:30 after a common history. The remaining gap must be absorbed by the errors of the two schedules on each side of the split.
+
+* Online capacity totals W = 6.293618 kWh from 19:00 onward, less than the capacity available at 18:30. The threshold is g/(2W), or about 5.92958%.
+* Site capacity is F = 52c kWh per slot. The single 18:30 slot now gives the smaller allowance. The threshold is g/(2F), or about 0.21564%.
+
+At 18:00 average the two feasible allocations. This leaves r = (L + c + H)/2 kWh for the last EV. At 18:30 subtract the current request from the remaining total to get E. Clip E to [r − c, r] to get E′. Give the last EV r − E′ now. Spread E′ − E over the two subsequent nonempty slots in proportion to their capacities, as each request arrives. The correction remains feasible even when the requested profile has a zero or a saturated slot. The script checks all ten distinct vertices of the three regions where these expressions are affine. The construction attains both lower bounds.
+
+With the same 18:00 prefix, Ramp already attains its maximum change of 23.392883 kW in the next step, at E = L. Increasing the late energy by x kWh lowers the 18:30 power by 2x kW and makes that step strictly larger. A public minimum-ramp tie-break therefore removes the ambiguity within this family. The two illustrated plans minimize the primary deviation objective. Only one of them also minimizes the largest ramp.
+
+For an independent numerical cross-check use `python -B replication/experiments/replay/deadline.py --source PATH`. The LP shares all EV charging decisions through either 17:30 or 18:00, allowing deviations within the band even in the common history after the initial request. It optimizes the remaining decisions separately for the two extreme plans. Its minima are zero through 17:30 and agree with the two fractions above through 18:00.
 
 ### Exact checks for the opening and evening examples
 
